@@ -1,0 +1,135 @@
+/* Washington Slagbaai, nature fee, camping, history and project pages.
+   Tokens only. Loaded after style.css through the page's extra head. */
+
+/* ---------- hero, shorter than the homepage ledge ---------- */
+.ledge--short { min-height: min(78dvh, 720px); }
+.ledge--short .ledge__plate { max-width: 820px; }
+.crumbs--on-ink, .crumbs--on-ink a, .crumbs--on-ink span { color: var(--color-on-ink-2); }
+.crumbs--on-ink a { text-decoration-color: var(--color-on-ink-edge); }
+.crumbs--on-ink a:hover { color: var(--color-on-ink); }
+.crumbs--on-ink a:focus-visible { outline: 2px solid var(--color-on-ink); outline-offset: 2px; border-radius: 4px; }
+
+/* ---------- text and photo pairs ---------- */
+.split { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 6fr); gap: var(--space-2xl); align-items: center; }
+.split--rev .split__photo { order: -1; }
+.split--text { grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); align-items: start; }
+.split__body { display: grid; gap: var(--space-md); justify-items: start; }
+.split__body > * { margin: 0; }
+.split__body p { color: var(--color-ink-2); max-width: 60ch; }
+.section--ink .split__body p { color: var(--color-on-ink-2); }
+.split__photo { aspect-ratio: 4 / 3; }
+.statement + p { margin-top: 0; }
+.fee__price--s { font-size: clamp(3rem, 5vw, 4.5rem); }
+.lead-p { font-size: var(--text-lead); line-height: 1.5; color: var(--color-ink-2); max-width: 52ch; margin: 0 0 var(--space-lg); }
+.src-p { font-size: var(--text-sm); color: var(--color-muted); }
+
+/* ---------- before you go ---------- */
+.go { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: var(--space-2xl); align-items: start; }
+.go__status { padding: var(--space-lg); display: grid; gap: var(--space-md); align-content: start; }
+.go__facts { display: grid; gap: var(--space-lg); }
+.go__note { margin: 0; color: var(--color-muted); font-size: var(--text-sm); }
+.go__h3 { font-size: var(--text-lg); margin: 0 0 var(--space-sm); }
+.defs { margin: 0; border-top: var(--rule-hair) solid var(--color-ink); }
+.defs > div { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 5fr); gap: var(--space-md); padding-block: var(--space-sm); border-bottom: var(--rule-hair) solid var(--color-rule); }
+.defs dt { font-weight: 600; }
+.defs dd { margin: 0; color: var(--color-ink-2); }
+.defs--wide > div { grid-template-columns: minmax(0, 1fr) minmax(0, 3fr); }
+.hours--trails th, .hours--trails td { padding-right: var(--space-md); }
+.hours--trails thead th { color: var(--color-muted); font-size: var(--text-sm); font-weight: 600; }
+.hours--trails td:last-child { text-align: right; white-space: nowrap; padding-right: 0; }
+
+/* ---------- vehicles ---------- */
+.vehicles { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--gap-columns); align-items: start; }
+.vcard { padding: var(--space-xl); display: grid; gap: var(--space-md); background: var(--color-paper); }
+.vcard h3 { margin: 0; }
+.vcard__tours { margin: var(--space-sm) 0 0; padding-top: var(--space-md); border-top: var(--rule-hair) solid var(--color-rule); color: var(--color-ink-2); }
+.checklist--no li::before { background: var(--color-muted); border-radius: 50%; }
+.checklist--cols { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-md) var(--gap-columns); }
+.checklist--cols li { padding-block: var(--space-xs); border-top: var(--rule-hair) solid var(--color-rule); padding-left: var(--space-lg); }
+.checklist--cols li::before { top: 1.05em; left: 0; }
+
+/* ---------- activity switcher: radio tabs, no script ---------- */
+.acts { position: relative; display: flex; flex-wrap: wrap; gap: var(--space-xs); }
+.acts__in { position: absolute; width: 1px; height: 1px; margin: 0; opacity: 0; pointer-events: none; }
+.acts__tab { display: inline-flex; align-items: center; min-height: 48px; padding: var(--space-xs) var(--space-lg); border-radius: 10px; border: var(--rule-hair) solid var(--color-rule); background: var(--color-paper); font-weight: 600; cursor: pointer; transition: background-color var(--dur-micro) var(--ease-out), color var(--dur-micro) var(--ease-out), border-color var(--dur-micro) var(--ease-out); }
+.acts__in:not(:checked) + .acts__tab:hover { border-color: var(--color-ink); }
+.acts__in:checked + .acts__tab { background: var(--color-ink); border-color: var(--color-ink); color: var(--color-paper); }
+.acts__in:focus-visible + .acts__tab { outline: 2px solid var(--color-focus); outline-offset: 2px; }
+.acts__panel { display: none; flex: 0 0 100%; margin-top: var(--space-lg); grid-template-columns: minmax(0, 6fr) minmax(0, 6fr); gap: var(--space-2xl); align-items: start; }
+.acts__panel .photo { aspect-ratio: 4 / 3; }
+.acts__text { display: grid; gap: var(--space-md); justify-items: start; align-content: start; width: 100%; }
+.acts__text p { margin: 0; color: var(--color-ink-2); max-width: 56ch; }
+.acts__text .hours { max-width: 56ch; }
+.acts__in:nth-of-type(1):checked ~ .acts__panel:nth-of-type(1),
+.acts__in:nth-of-type(2):checked ~ .acts__panel:nth-of-type(2),
+.acts__in:nth-of-type(3):checked ~ .acts__panel:nth-of-type(3),
+.acts__in:nth-of-type(4):checked ~ .acts__panel:nth-of-type(4),
+.acts__in:nth-of-type(5):checked ~ .acts__panel:nth-of-type(5) { display: grid; animation: acts-in var(--dur-short) var(--ease-out); }
+@keyframes acts-in { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+
+/* ---------- role, downloads, contact ---------- */
+.layout--flat { padding-block: 0; }
+.aside-flat { display: grid; gap: var(--space-lg); align-content: start; }
+.well__h { font-size: var(--text-lg); margin: 0 0 var(--space-sm); }
+.plain { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--space-xs); color: var(--color-ink-2); }
+
+/* ---------- fee page ---------- */
+.paths { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--gap-columns); }
+.path { padding: var(--space-xl); display: grid; gap: var(--space-md); align-content: start; background: var(--color-paper); }
+.path h3 { margin: 0; }
+.path p { margin: 0; color: var(--color-ink-2); }
+.path-note { margin: var(--space-xl) 0 0; font-size: var(--text-lg); max-width: 60ch; color: var(--color-ink); }
+.next-links { display: grid; gap: var(--space-sm); justify-items: start; }
+
+/* ---------- camping ---------- */
+.pricestrip { margin: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--gap-columns); border-top: var(--rule-hair) solid var(--color-ink); padding-top: var(--space-lg); }
+.pricestrip dt { font-weight: 600; color: var(--color-ink-2); }
+.pricestrip dd { margin: 0; }
+.pricestrip dd:not(.pricestrip__s) { font-size: var(--text-section); font-weight: 700; letter-spacing: var(--tracking-display); line-height: 1.05; margin-block: var(--space-2xs); }
+.pricestrip__s { color: var(--color-ink-2); }
+.cabins { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--gap-columns); margin-bottom: var(--space-2xl); }
+.cabin { padding: var(--space-xl); display: grid; gap: var(--space-sm); align-content: start; background: var(--color-paper); }
+.cabin h3, .cabin p { margin: 0; }
+.cabin h3 a { color: var(--color-ink); text-decoration-thickness: 1px; }
+.cabin__n { font-size: var(--text-2xl); font-weight: 700; letter-spacing: var(--tracking-display); line-height: 1.05; }
+.cabin p:last-child { color: var(--color-ink-2); }
+.gallery { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--gap-columns); }
+.gallery .photo { aspect-ratio: 4 / 3; }
+.gallery--two { grid-template-columns: repeat(2, minmax(0, 1fr)); margin-top: var(--space-xl); }
+
+/* ---------- history ---------- */
+.tl { border-top: var(--rule-hair) solid var(--color-ink); margin-bottom: var(--space-xl); }
+.tl__row { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 5fr); gap: var(--gap-columns); padding-block: var(--space-md); border-bottom: var(--rule-hair) solid var(--color-rule); }
+.tl__row p { margin: 0; }
+.prose .tl__year { font-size: var(--text-title); font-weight: 700; letter-spacing: var(--tracking-display); color: var(--color-ink); }
+
+/* ---------- project page ---------- */
+.stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--gap-columns); margin: 0 0 var(--space-xl); border-top: var(--rule-hair) solid var(--color-ink); padding-top: var(--space-md); }
+.stats dt { font-weight: 600; color: var(--color-ink-2); }
+.stats dd { margin: 0; }
+.stats dd:not(.stats__s) { font-size: var(--text-section); font-weight: 700; letter-spacing: var(--tracking-display); line-height: 1.05; }
+.stats__s { color: var(--color-muted); font-size: var(--text-sm); }
+.qa-h { margin: var(--space-xl) 0 var(--space-sm); }
+.prose .qa .answer p { margin: 0 0 var(--space-sm); }
+
+/* ---------- responsive ---------- */
+@media (max-width: 60rem) {
+  .split, .split--text, .go, .acts__panel, .vehicles, .paths, .cabins, .pricestrip, .stats { grid-template-columns: minmax(0, 1fr); }
+  .split { gap: var(--space-xl); }
+  .split--rev .split__photo { order: 0; }
+  .gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .checklist--cols { grid-template-columns: minmax(0, 1fr); }
+  .ledge--short { min-height: 0; }
+  .ledge--short .ledge__inner { padding-block: var(--space-3xl) var(--space-3xl); }
+  .tl__row { grid-template-columns: minmax(0, 1fr); gap: var(--space-2xs); }
+  .defs > div, .defs--wide > div { grid-template-columns: minmax(0, 1fr); gap: var(--space-2xs); }
+}
+@media (max-width: 40rem) {
+  .gallery, .gallery--two { grid-template-columns: minmax(0, 1fr); }
+  .vcard, .path, .cabin { padding: var(--space-lg); }
+  .acts__tab { padding-inline: var(--space-md); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .acts__panel { animation: none !important; }
+  .acts__tab { transition: none; }
+}

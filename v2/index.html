@@ -45,7 +45,7 @@
   <p class="hero__credit">Klein Bonaire. Photo: STINAPA</p>
 </section>
 
-<section class="parks" id="parks" aria-label="The two national parks">
+<section class="parks arch-top" id="parks" aria-label="The two national parks">
   <a class="park park--marine" href="../bonaire-national-marine-park/">
     <img src="../img/site-hawksbill-coral.webp" alt="A hawksbill turtle above a coral head" width="1600" height="1067" loading="lazy">
     <div class="park__band">
@@ -66,29 +66,46 @@
   </a>
 </section>
 
-<section class="fee" id="fee" aria-labelledby="fee-h">
-  <svg class="fee__step" viewBox="0 0 30 30" preserveAspectRatio="none" aria-hidden="true"><path d="M6.61 30.04V16.63H15.43L30.06 3.57V30.04Z"/></svg>
+<section class="fee arch-top" id="fee" aria-labelledby="fee-h">
   <div class="wrap fee__grid">
-    <div>
-      <p class="fee__price" aria-hidden="true">$40</p>
-      <h2 class="fee__h" id="fee-h">One fee. Both parks. All year.</h2>
-      <p class="fee__small">Valid 1 January to 31 December. Cruise day $10. Your QR code arrives by email.</p>
+    <div class="coin-stage">
+      <button class="coin" type="button" aria-label="Flip the nature tag" aria-pressed="false" data-coin>
+        <span class="coin__face coin__front">
+          <svg viewBox="0 0 200 200" aria-hidden="true">
+            <defs><path id="ring" d="M100,100 m-78,0 a78,78 0 1,1 156,0 a78,78 0 1,1 -156,0"/></defs>
+            <circle cx="100" cy="100" r="96" class="coin__rim"/>
+            <circle cx="100" cy="100" r="88" class="coin__disc"/>
+            <circle cx="100" cy="100" r="66" class="coin__line"/>
+            <text class="coin__ring"><textPath href="#ring" startOffset="0" textLength="482" lengthAdjust="spacing">NATURE IS OUR LIVELIHOOD · BONAIRE NATIONAL PARKS ·</textPath></text>
+          </svg>
+          <img src="../img/logo.svg" alt="" width="244" height="46" class="coin__logo">
+        </span>
+        <span class="coin__face coin__back" aria-hidden="true">
+          <svg viewBox="0 0 200 200"><circle cx="100" cy="100" r="96" class="coin__rim"/><circle cx="100" cy="100" r="88" class="coin__disc"/><circle cx="100" cy="100" r="66" class="coin__line"/></svg>
+          <span class="coin__value">$40</span><span class="coin__year">2026</span>
+        </span>
+      </button>
+      <span class="coin-shadow" aria-hidden="true"></span>
     </div>
-    <form class="checker" data-checker onsubmit="return false" aria-label="Do I need to pay?">
-      <fieldset><legend>Where do you live?</legend><div class="choices"><label class="choice"><input type="radio" name="live" value="dc"><span>Dutch Caribbean</span></label><label class="choice"><input type="radio" name="live" value="else" checked><span>Somewhere else</span></label></div></fieldset>
-      <fieldset><legend>How old are you?</legend><div class="choices"><label class="choice"><input type="radio" name="age" value="kid"><span>Under 13</span></label><label class="choice"><input type="radio" name="age" value="adult" checked><span>13 or older</span></label></div></fieldset>
-      <fieldset data-dive hidden><legend>Will you scuba dive?</legend><div class="choices"><label class="choice"><input type="radio" name="dive" value="yes"><span>Yes</span></label><label class="choice"><input type="radio" name="dive" value="no" checked><span>No</span></label></div></fieldset>
-      <fieldset><legend>How long are you here?</legend><div class="choices"><label class="choice"><input type="radio" name="how" value="stay" checked><span>Staying on the island</span></label><label class="choice"><input type="radio" name="how" value="cruise"><span>One cruise day</span></label></div></fieldset>
-      <div class="verdict" role="status" aria-live="polite"
-           data-full="$40|Valid until 31 December. Your QR code arrives by email."
-           data-cruise="$10|The cruise fee covers one day in both parks."
-           data-res="Free|Residents of Aruba, Bonaire, Curaçao, Sint Maarten, Statia and Saba don't pay. Carry your ID."
-           data-kid="Free|Children under 13 don't pay, unless they scuba dive.">
-        <p class="verdict__amount" data-amount>$40</p>
-        <p class="verdict__why" data-why>Valid until 31 December. Your QR code arrives by email.</p>
-        <div class="actions"><a class="btn btn--ink" data-paybtn href="https://stinapa.bonairenaturefee.org/purchase-nature">Pay online</a><a href="#ask">Lost your QR code?</a></div>
-      </div>
-    </form>
+    <div class="fee__text">
+      <h2 id="fee-h">Pay your nature fee</h2>
+      <p class="fee__small">One tag for the sea and Washington Slagbaai. $40 a person, valid January to December. Cruise day $10.</p>
+      <form class="checker" data-checker onsubmit="return false" aria-label="Do I need to pay?">
+        <fieldset><legend>Where do you live?</legend><div class="choices"><label class="choice"><input type="radio" name="live" value="dc"><span>Dutch Caribbean</span></label><label class="choice"><input type="radio" name="live" value="else" checked><span>Somewhere else</span></label></div></fieldset>
+        <fieldset><legend>How old are you?</legend><div class="choices"><label class="choice"><input type="radio" name="age" value="kid"><span>Under 13</span></label><label class="choice"><input type="radio" name="age" value="adult" checked><span>13 or older</span></label></div></fieldset>
+        <fieldset data-dive hidden><legend>Will you scuba dive?</legend><div class="choices"><label class="choice"><input type="radio" name="dive" value="yes"><span>Yes</span></label><label class="choice"><input type="radio" name="dive" value="no" checked><span>No</span></label></div></fieldset>
+        <fieldset><legend>How long are you here?</legend><div class="choices"><label class="choice"><input type="radio" name="how" value="stay" checked><span>Staying on the island</span></label><label class="choice"><input type="radio" name="how" value="cruise"><span>One cruise day</span></label></div></fieldset>
+        <div class="verdict" role="status" aria-live="polite"
+             data-full="$40|Valid until 31 December. Your QR code arrives by email."
+             data-cruise="$10|The cruise fee covers one day in both parks."
+             data-res="Free|Residents of Aruba, Bonaire, Curaçao, Sint Maarten, Statia and Saba don't pay. Carry your ID."
+             data-kid="Free|Children under 13 don't pay, unless they scuba dive.">
+          <p class="verdict__amount" data-amount>$40</p>
+          <p class="verdict__why" data-why>Valid until 31 December. Your QR code arrives by email.</p>
+          <div class="actions"><a class="btn btn--yellow" data-paybtn href="https://stinapa.bonairenaturefee.org/purchase-nature">Pay online</a><a href="#ask">Lost your QR code?</a></div>
+        </div>
+      </form>
+    </div>
   </div>
 </section>
 
@@ -170,6 +187,7 @@ document.querySelectorAll("[data-yt]").forEach((b) => b.addEventListener("click"
   f.title = b.getAttribute("aria-label"); f.allow = "autoplay; encrypted-media; picture-in-picture"; f.allowFullscreen = true;
   b.replaceChildren(f);
 }, { once: true }));
+document.querySelectorAll("[data-coin]").forEach((c) => c.addEventListener("click", () => c.setAttribute("aria-pressed", String(c.getAttribute("aria-pressed") !== "true"))));
 </script>
 </body>
 </html>

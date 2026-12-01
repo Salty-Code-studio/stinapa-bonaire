@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>The comms desk, a demo for STINAPA</title>
+<meta name="description" content="A ranger note becomes posts in three languages, approved by a person.">
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;600;700&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../pitch.css">
+</head>
+<body>
+<header class="top"><div class="wrap top__row"><a class="mark" href="../">Salty Code Studio</a><span class="top__for">For STINAPA Bonaire, December 2026</span></div></header>
+<main>
+
+<section class="hero hero--small">
+  <div class="wrap">
+    <p class="crumb"><a href="./../">Back to the proposal</a></p>
+    <h1>The comms desk</h1>
+    <p class="lead">A ranger writes one note. AI drafts the posts in three languages. A person on your team decides what goes out.</p>
+    <p class="demo-note">This is a demo with an example note. Nothing is published or sent.</p>
+  </div>
+</section>
+<section class="sec">
+  <div class="wrap desk">
+    <div class="desk__note">
+      <label for="note"><h2>Ranger note</h2></label>
+      <textarea id="note" rows="7">This morning we found 3 hawksbill nests on No Name beach, Klein Bonaire. Nests are marked with tape. Please keep 10 metres away and no lights on the beach at night.</textarea>
+      <p class="hint">Example note. In the real desk, rangers send this from their phone or by voice.</p>
+      <button class="btn btn--main" type="button" data-make>Draft the posts</button>
+    </div>
+    <div class="desk__drafts">
+      <p class="empty" data-empty>Drafts appear here.</p>
+      <article class="draft" data-draft hidden>
+  <header><h3>Papiamentu</h3><span class="state" data-state>Draft, waiting for a person</span></header>
+  <textarea lang="pap" rows="5" aria-label="Papiamentu draft, edit before approving">Awe mainta nos a haña 3 nesto di turtuga karèt na playa No Name, Klein Bonaire. E nestonan ta marká ku cinta. Por fabor keda 10 meter leu i no usa lus riba playa anochi. Danki pa yuda protehá nos turtuganan!</textarea>
+  <div class="draft__foot">
+    <label class="check"><input type="checkbox" data-ok> I read this and it is right</label>
+    <button class="btn btn--main" type="button" data-pub disabled>Approve</button>
+  </div>
+</article><article class="draft" data-draft hidden>
+  <header><h3>Nederlands</h3><span class="state" data-state>Draft, waiting for a person</span></header>
+  <textarea lang="nl" rows="5" aria-label="Nederlands draft, edit before approving">Vanochtend vonden we 3 nesten van de karetschildpad op No Name beach, Klein Bonaire. De nesten zijn gemarkeerd met lint. Blijf 10 meter afstand en gebruik 's nachts geen licht op het strand. Dank je wel!</textarea>
+  <div class="draft__foot">
+    <label class="check"><input type="checkbox" data-ok> I read this and it is right</label>
+    <button class="btn btn--main" type="button" data-pub disabled>Approve</button>
+  </div>
+</article><article class="draft" data-draft hidden>
+  <header><h3>English</h3><span class="state" data-state>Draft, waiting for a person</span></header>
+  <textarea lang="en" rows="5" aria-label="English draft, edit before approving">This morning we found 3 hawksbill turtle nests on No Name beach, Klein Bonaire. The nests are marked with tape. Please keep 10 metres away and keep the beach dark at night. Thank you for helping!</textarea>
+  <div class="draft__foot">
+    <label class="check"><input type="checkbox" data-ok> I read this and it is right</label>
+    <button class="btn btn--main" type="button" data-pub disabled>Approve</button>
+  </div>
+</article>
+      <p class="done" data-done hidden>All three approved. In the real desk they now go to the site, Instagram and the FAQ, and the change is logged with who approved it.</p>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="foot"><div class="wrap"><p>Salty Code Studio, Bonaire. <a href="mailto:info@saltycodestudio.com">info@saltycodestudio.com</a></p><p class="foot__note">A private concept for STINAPA. Not indexed. Photos and content on the concept site belong to STINAPA Bonaire.</p></div></footer>
+<script>
+(() => {
+  const make = document.querySelector("[data-make]");
+  const drafts = [...document.querySelectorAll("[data-draft]")];
+  const empty = document.querySelector("[data-empty]");
+  const done = document.querySelector("[data-done]");
+  make.addEventListener("click", () => {
+    empty.hidden = true;
+    drafts.forEach((d, i) => setTimeout(() => { d.hidden = false; }, 250 * (i + 1)));
+    make.textContent = "Drafted";
+    make.disabled = true;
+  });
+  drafts.forEach((d) => {
+    const ok = d.querySelector("[data-ok]"), pub = d.querySelector("[data-pub]"), st = d.querySelector("[data-state]");
+    ok.addEventListener("change", () => { pub.disabled = !ok.checked; });
+    pub.addEventListener("click", () => {
+      st.textContent = "Approved"; d.classList.add("is-ok"); pub.disabled = true; ok.disabled = true;
+      d.querySelector("textarea").readOnly = true;
+      done.hidden = !drafts.every((x) => x.classList.contains("is-ok"));
+    });
+  });
+})();
+</script>
+</body>
+</html>

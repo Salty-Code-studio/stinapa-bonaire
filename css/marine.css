@@ -1,3 +1,4 @@
+/* Hallmark · extends the stamp in ../style.css (Ink, STINAPA blue) · section styles only */
 /* Marine Park pages and the dive map. Loaded after style.css, tokens only. */
 
 /* ---------- shared bits ---------- */
@@ -134,7 +135,7 @@
 .dm-pin span { display: block; width: 14px; height: 14px; margin: 6px; border-radius: var(--radius-pill); background: var(--color-paper); border: 2px solid var(--color-ink); transition: transform var(--dur-short) var(--ease-out), background-color var(--dur-short) var(--ease-out); }
 .dm-pin:hover span { transform: scale(1.35); }
 .dm-pin.is-active span { transform: scale(1.7); background: var(--color-accent); border-color: var(--color-paper); }
-.dm-pin:focus-visible { outline: none; }
+.dm-pin:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; border-radius: var(--radius-pill); }
 .dm-pin:focus-visible span { outline: 3px solid var(--color-focus); outline-offset: 2px; background: var(--color-accent-soft); }
 
 /* ---------- responsive ---------- */
@@ -165,3 +166,5 @@
   .dm-pin span, .yt__play, .site, .dm-chip { transition: none; }
   .dm-pin:hover span { transform: none; }
 }
+
+.dm-pin--closed span { opacity: 0.45; }

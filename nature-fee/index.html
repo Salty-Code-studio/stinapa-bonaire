@@ -23,7 +23,7 @@
     <nav class="langs" aria-label="Language"><a href="../nature-fee/" hreflang="en" lang="en" aria-current="true">English</a><a href="../pap/nature-fee/" hreflang="pap" lang="pap">Papiamentu</a><a href="../nl/nature-fee/" hreflang="nl" lang="nl">Nederlands</a></nav>
     <div class="util-links">
       <a href="../contact/">Ask us</a>
-      <a href="https://wa.me/5997778444" class="wa"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21l1.65-3.8a9 9 0 1 1 3.4 2.9L3 21"/><path d="M9 10a.5.5 0 0 0 1 0V9a.5.5 0 0 0-1 0v1a5 5 0 0 0 5 5h1a.5.5 0 0 0 0-1h-1a.5.5 0 0 0 0 1"/></svg><span>WhatsApp</span></a>
+      <a href="https://wa.me/5997778444" class="wa"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21l1.65-3.8a9 9 0 1 1 3.4 2.9L3 21"/><path d="M9 10a.5.5 0 0 0 1 0V9a.5.5 0 0 0-1 0v1a5 5 0 0 0 5 5h1a.5.5 0 0 0 0-1h-1a.5.5 0 0 0 0 1"/></svg><span class="wa-label">WhatsApp</span></a>
       <a href="../donate/">Donate</a>
     </div>
   </div>
@@ -47,7 +47,7 @@
 
 <section class="section section--l" id="checker" aria-labelledby="fee-h">
   <div class="container">
-    <div class="head"><h2 id="fee-h">Do you need a nature fee?</h2><p class="lead">Answer three questions and you’ll know what to pay.</p></div>
+    <div class="head"><h2 id="fee-h">Do you need a nature fee?</h2><p class="lead">A few taps and you’ll know what to pay.</p></div>
     <div class="fee">
       <div class="fee__facts">
         <p class="fee__price">$40 <small>per person, per calendar year</small></p>
@@ -61,18 +61,18 @@
       </div>
       <form class="checker" data-checker onsubmit="return false">
         <fieldset><legend>Where do you live?</legend><div class="choices"><label class="choice"><input type="radio" name="live" value="dc"><span>Aruba, Bonaire, Curaçao, Sint Maarten, Statia or Saba</span></label><label class="choice"><input type="radio" name="live" value="else" checked><span>Somewhere else</span></label></div></fieldset>
-        <fieldset><legend>How old are you?</legend><div class="choices"><label class="choice"><input type="radio" name="age" value="kid"><span>Under 12</span></label><label class="choice"><input type="radio" name="age" value="adult" checked><span>12 or older</span></label></div></fieldset>
-        <fieldset data-dive hidden><legend>Will they scuba dive?</legend><div class="choices"><label class="choice"><input type="radio" name="dive" value="yes"><span>Yes</span></label><label class="choice"><input type="radio" name="dive" value="no" checked><span>No</span></label></div></fieldset>
+        <fieldset><legend>How old are you?</legend><div class="choices"><label class="choice"><input type="radio" name="age" value="kid"><span>Under 13</span></label><label class="choice"><input type="radio" name="age" value="adult" checked><span>13 or older</span></label></div></fieldset>
+        <fieldset data-dive hidden><legend>Will you scuba dive?</legend><div class="choices"><label class="choice"><input type="radio" name="dive" value="yes"><span>Yes</span></label><label class="choice"><input type="radio" name="dive" value="no" checked><span>No</span></label></div></fieldset>
         <fieldset><legend>How long are you here?</legend><div class="choices"><label class="choice"><input type="radio" name="how" value="stay" checked><span>Staying on the island</span></label><label class="choice"><input type="radio" name="how" value="cruise"><span>One day, off a cruise ship</span></label></div></fieldset>
         <div class="verdict" role="status" aria-live="polite"
              data-full="$40|Valid until 31 December. Your QR code arrives by email."
              data-cruise="$10|The cruise fee covers one day in both parks."
              data-res="Free|Residents of the six islands don&#x27;t pay. Carry your official ID."
-             data-kid="Free|Children under 12 don&#x27;t pay, unless they scuba dive.">
+             data-kid="Free|Children under 13 don&#x27;t pay, unless they scuba dive.">
           <p class="verdict__amount" data-amount>$40</p>
           <p class="verdict__why" data-why>Valid until 31 December. Your QR code arrives by email.</p>
           <div class="actions">
-            <a class="btn btn--primary" data-paybtn href="https://stinapa.bonairenaturefee.org/purchase">Pay online</a>
+            <a class="btn btn--primary" data-paybtn href="https://stinapa.bonairenaturefee.org/purchase-nature">Pay online</a>
             <a class="btn" href="#lost">Lost your QR code?</a>
           </div>
         </div>
@@ -83,8 +83,8 @@
 
 <section class="section section--band" aria-labelledby="ex-h">
   <div class="container">
-    <div class="head head--stack"><h2 id="ex-h">Who doesn’t pay</h2></div>
-    <div class="rows"><div class="row"><h3>Residents of six islands</h3><p>Aruba, Bonaire, Curaçao, Sint Maarten, Sint Eustatius and Saba. Carry your official ID.</p><span class="tag tag--in">Free</span></div><div class="row"><h3>Children under 12</h3><p>Free, unless they scuba dive. Children who dive pay the full fee.</p><span class="tag tag--in">Free</span></div><div class="row"><h3>Cruise passengers</h3><p>Pay a lower fee for one day.</p><span class="tag tag--on">$10</span></div></div>
+    <div class="head head--stack"><h2 id="ex-h">Who pays less, or nothing</h2></div>
+    <div class="rows"><div class="row"><h3>Residents of six islands</h3><p>Aruba, Bonaire, Curaçao, Sint Maarten, Sint Eustatius and Saba. Carry your official ID.</p><span class="tag tag--in">Free</span></div><div class="row"><h3>Children under 13</h3><p>Free, unless they scuba dive. Children who dive pay the full fee.</p><span class="tag tag--in">Free</span></div><div class="row"><h3>Cruise passengers</h3><p>Pay a lower fee for one day.</p><span class="tag tag--on">$10</span></div></div>
   </div>
 </section>
 
@@ -95,7 +95,7 @@
       <div class="path well">
         <h3>Online, before you arrive</h3>
         <p>Buy your fee online and check in faster at the park.</p>
-        <div class="actions"><a class="btn btn--primary" href="https://stinapa.bonairenaturefee.org/purchase">Pay online</a></div>
+        <div class="actions"><a class="btn btn--primary" href="https://stinapa.bonairenaturefee.org/purchase-nature">Pay online</a></div>
       </div>
       <div class="path well">
         <h3>At the park entrance</h3>
@@ -124,12 +124,12 @@
   </div>
 </section>
 
-<section class="section section--ink" aria-labelledby="next-h">
+<section class="section section--band" aria-labelledby="next-h">
   <div class="container statement-row">
     <h2 id="next-h" class="statement">Planning your visit?</h2>
     <div class="next-links">
-      <a class="btn btn--light" href="../washington-slagbaai-national-park/">Washington Slagbaai hours and rules</a>
-      <a class="btn btn--light" href="../rules-and-regulations/">Marine park rules</a>
+      <a class="btn btn--primary" href="../washington-slagbaai-national-park/">Washington Slagbaai hours and rules</a>
+      <a class="btn" href="../rules-and-regulations/">Marine park rules</a>
     </div>
   </div>
 </section>

@@ -94,12 +94,17 @@
     const wa = $("[data-wa]", empty);
     const items = $$("details", list);
     const norm = (s) => s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "");
+    // Words that say nothing about the topic, in English, Papiamentu and Dutch
+    const STOP = new Set("over under near can the and you your are for with what when where how who why does need have there this that from into allowed about any get bring take will would should could much many more less lot also just been was were may might its it's our ken kiko kon unda ki ora ta mester por tin bo mi nan nos e un di den ku pa riba aki einan of het een wat wie hoe waar wanneer mag kan moet ik je jij u we zijn bij voor met van naar ook".split(" "));
+    const index = items.map((d) => norm(d.dataset.kw + " " + d.querySelector("summary").textContent).split(/[^a-z0-9]+/).filter(Boolean));
+    const matches = (kws, w) => kws.some((k) => k === w || (w.length >= 4 && k.startsWith(w)) || (k.length >= 4 && w.startsWith(k)));
     ask.addEventListener("input", () => {
-      const words = norm(ask.value).split(/\s+/).filter((w) => w.length > 2);
+      const words = norm(ask.value).replace(/[^a-z0-9\s-]/g, " ").split(/\s+/).filter((w) => w.length > 2 && !STOP.has(w));
+      const scores = index.map((kws) => words.filter((w) => matches(kws, w)).length);
+      const best = Math.max(0, ...scores);
       let shown = 0;
-      items.forEach((d) => {
-        const kw = norm(d.dataset.kw + " " + d.textContent);
-        const hit = !words.length || words.some((w) => kw.includes(w));
+      items.forEach((d, i) => {
+        const hit = !ask.value.trim() || (best > 0 && scores[i] === best);
         d.hidden = !hit;
         if (hit) shown++;
         d.open = words.length > 0 && hit && shown === 1;

@@ -103,7 +103,7 @@
     map.on("blur", () => map.scrollWheelZoom.disable());
 
     rows.forEach((r) => {
-      const icon = L.divIcon({ className: "dm-pin", html: "<span></span>", iconSize: [26, 26], iconAnchor: [13, 13] });
+      const icon = L.divIcon({ className: "closed" in r.dataset ? "dm-pin dm-pin--closed" : "dm-pin", html: "<span></span>", iconSize: [26, 26], iconAnchor: [13, 13] });
       const m = L.marker([+r.dataset.lat, +r.dataset.lng], {
         icon, title: `${r.dataset.num}. ${r.dataset.name}`, keyboard: true, riseOnHover: true,
       }).addTo(map);

@@ -1,0 +1,150 @@
+/* Hallmark · extends ../style.css · theme: custom (STINAPA's own brand) · the four logo squares give each section its colour and its curve
+ * Lemon Milk heads over DM Sans, both STINAPA's own faces · posture: committed per section */
+/* waive theme-ink · tokens of the dealt Ink theme are remapped to STINAPA's palette by brand request */
+
+@font-face { font-family: "Lemon Milk"; font-weight: 700; font-display: swap; src: url("fonts/LemonMilkBold.woff2") format("woff2"); }
+@font-face { font-family: "Lemon Milk"; font-weight: 500; font-display: swap; src: url("fonts/LemonMilkMedium.woff2") format("woff2"); }
+
+:root {
+  /* STINAPA palette, from their logo and stylesheet */
+  --st-blue: #006DB6; --st-blue-light: #00B5EB; --st-sky: #55C4DE; --st-wordmark: #0054A2;
+  --st-green: #008E3C; --st-green-light: #9AC214;
+  --st-yellow: #FFC800; --st-yellow-light: #FFE200; --st-yellow-press: #E0B000;
+  --st-orange: #EA642D; --st-red: #E1000B;
+  --st-slate: #2F464C; --st-slate-2: #3D5960;
+
+  /* the shared tokens every page module already uses, now in STINAPA's colours */
+  --color-paper: #FFFFFF; --color-paper-2: #F3F6F6; --color-paper-3: #E8EBEC;
+  --color-ink: #1E2F33; --color-ink-2: #3A4F54; --color-muted: #5B6E72;
+  --color-rule: #D5DEDF; --color-rule-2: #E6ECEC;
+  --color-accent: var(--st-blue); --color-accent-ink: #FFFFFF;
+  --color-accent-soft: #DDF1F8; --color-accent-soft-ink: #00446F;
+  --color-focus: var(--st-blue);
+  --color-on-ink: #FFFFFF; --color-on-ink-2: #D5E2E3;
+  --color-ink-plate: rgba(30, 47, 51, 0.78);
+  --font-display: "Lemon Milk", "Montserrat", system-ui, sans-serif;
+  --font-body: "DM Sans", system-ui, sans-serif;
+  --tracking-display: 0; --display-weight: 700;
+  --radius-card: 6px;
+  --text-display: clamp(2.1rem, 3.6vw + 0.6rem, 4.2rem);
+  --text-display-s: clamp(1.9rem, 2.6vw + 0.6rem, 3.2rem);
+  --text-section: clamp(1.6rem, 1.8vw + 0.9rem, 2.6rem);
+  --text-title: clamp(1.02rem, 0.4vw + 0.9rem, 1.25rem);
+  --text-md: 1.0625rem;
+  /* per-section theme, set on body[data-theme] */
+  --th-bg: var(--st-slate); --th-ink: #FFFFFF; --th-ink-2: #D5E2E3; --th-shape: var(--st-slate-2); --th-accent: var(--st-sky);
+  --shadow-a: rgba(0, 0, 0, 0.5); --shadow-0: rgba(0, 0, 0, 0);
+}
+body[data-theme="blue"] { --th-bg: var(--st-blue); --th-shape: var(--st-blue-light); --th-accent: var(--st-blue); }
+body[data-theme="green"] { --th-bg: var(--st-green); --th-shape: var(--st-green-light); --th-accent: var(--st-green); }
+body[data-theme="yellow"] { --th-bg: var(--st-yellow); --th-shape: var(--st-yellow-light); --th-ink: var(--color-ink); --th-ink-2: var(--color-ink); --th-accent: var(--st-blue); }
+body[data-theme="orange"] { --th-bg: var(--st-orange); --th-shape: var(--st-red); --th-ink: #14181A; --th-ink-2: #14181A; --th-accent: var(--st-orange); }
+body[data-theme="slate"] { --th-accent: var(--st-blue); }
+
+/* photographs at natural colour (the dealt theme muted them) */
+[data-slot] > img { filter: none; }
+
+/* headings: Lemon Milk is capitals only, so keep it tight and never tracked */
+h1, h2, h3 { letter-spacing: 0; line-height: 1.04; }
+h3 { line-height: 1.15; }
+body { font-size: var(--text-md); }
+
+/* ---------- top nav ---------- */
+.concept-bar { background: #14181A; }
+.topnav { position: sticky; top: 0; z-index: var(--z-sticky-nav); background: var(--color-paper); border-bottom: 1px solid var(--color-rule); }
+.topnav__row { display: flex; align-items: center; gap: var(--space-xl); min-height: 76px; }
+.topnav__logo { display: inline-flex; flex-shrink: 0; border-radius: 4px; }
+.topnav__logo img { width: 180px; height: auto; }
+.site-nav { margin-left: auto; }
+.site-nav ul { list-style: none; display: flex; gap: var(--space-lg); margin: 0; padding: 0; }
+.site-nav a { text-decoration: none; font-weight: 700; font-size: 15px; color: var(--color-ink); padding-block: var(--space-xs); border-bottom: 3px solid transparent; transition: border-color var(--dur-short) var(--ease-out), color var(--dur-short) var(--ease-out); }
+.site-nav a:hover { border-bottom-color: var(--st-blue-light); }
+.site-nav a[aria-current] { border-bottom-color: var(--th-accent); }
+.site-nav .nav-extra { display: none; }
+.langs { display: flex; gap: var(--space-sm); font-size: 14px; }
+.langs a { text-decoration: none; color: var(--color-ink-2); font-weight: 400; min-height: 32px; display: inline-flex; align-items: center; }
+.langs a[aria-current] { color: var(--color-ink); font-weight: 700; text-decoration: none; }
+.langs a:hover { color: var(--st-blue); }
+.lang-off { color: var(--color-muted); opacity: 0.55; text-decoration: none; cursor: help; min-height: 32px; display: inline-flex; align-items: center; }
+.menu-btn { display: none; width: 48px; height: 48px; align-items: center; justify-content: center; border: 1px solid var(--color-rule); border-radius: 6px; background: var(--color-paper); color: var(--color-ink); cursor: pointer; }
+
+/* ---------- buttons: STINAPA's primary button is yellow ---------- */
+.btn { font-family: var(--font-display); font-weight: 700; font-size: 14px; border-radius: 4px; border-width: 2px; }
+.btn--primary { background: var(--st-yellow); border-color: var(--st-yellow); color: var(--color-ink); }
+.btn--primary:hover { background: var(--st-yellow-light); border-color: var(--st-yellow-light); color: var(--color-ink); }
+.btn--primary:active { background: var(--st-yellow-press); }
+.btn--light { background: var(--color-paper); border-color: var(--color-paper); color: var(--color-ink); }
+.btn--sm { font-size: 13px; }
+.tag { font-family: var(--font-body); }
+
+/* ---------- page heads: one logo square per section ---------- */
+.ph { position: relative; background: var(--th-bg); color: var(--th-ink); overflow: clip; isolation: isolate; }
+.ph__shape { position: absolute; left: 0; right: 0; top: 0; width: 100%; height: clamp(70px, 9vw, 130px); z-index: -1; }
+.ph__shape path { fill: var(--th-shape); }
+.ph__inner { padding-block: clamp(110px, 12vw, 170px) var(--space-3xl); }
+.ph h1 { color: var(--th-ink); max-width: 20ch; font-size: var(--text-display); }
+.ph .lead { color: var(--th-ink-2); margin-top: var(--space-md); max-width: 52ch; }
+.ph .crumbs { color: var(--th-ink-2); margin-bottom: var(--space-lg); }
+.ph .crumbs a { color: var(--th-ink); }
+.ph--photo { background: var(--th-bg); }
+.ph__photo { position: relative; height: clamp(260px, 42vw, 540px); }
+.ph__photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.ph__band { position: relative; background: var(--th-bg); }
+.ph__band .container { padding-block: var(--space-md) var(--space-3xl); }
+.ph__curve { position: absolute; left: 0; right: 0; bottom: calc(100% - 1px); width: 100%; height: clamp(70px, 10vw, 150px); }
+.ph__curve path { fill: var(--th-bg); }
+body[data-theme="green"] .ph__curve { height: clamp(90px, 13vw, 200px); }
+body[data-theme="orange"] .ph__curve { height: clamp(110px, 16vw, 240px); }
+
+/* the old page head, if a module still builds its own */
+.page-head { border-bottom: 0; background: var(--color-paper-2); }
+
+/* ---------- sections ---------- */
+.section--ink { background: var(--st-slate); }
+.section--band { background: var(--color-paper-2); border-block: 0; }
+.statement { color: var(--color-on-ink); }
+.well { border-radius: var(--radius-card); }
+.photo { border-radius: var(--radius-card); }
+.rows, .ruled, .qa, .downloads, .hours, .fee__facts dl { border-top-color: var(--color-ink); }
+a:not([class]):hover { color: var(--st-blue); text-decoration-color: var(--st-blue); }
+.card-link:hover h3, .place:hover h3, .qa summary:hover { color: var(--st-blue); }
+.checker { border-radius: var(--radius-card); }
+.choice span { border-radius: 4px; border-width: 2px; }
+.verdict__amount, .fee__price { font-family: var(--font-display); }
+
+/* ---------- footer ---------- */
+.site-foot { background: var(--st-slate); }
+.foot-squares { display: flex; gap: var(--space-xs); margin-bottom: var(--space-xl); }
+.foot-squares img { width: 40px; height: 40px; }
+.foot-statement { font-family: var(--font-display); font-size: var(--text-section); line-height: 1.1; }
+.foot-h { font-family: var(--font-body); }
+.foot-cols { border-top-color: rgba(255, 255, 255, 0.2); }
+
+@media (max-width: 75rem) {
+  .site-nav ul { gap: var(--space-md); }
+  .topnav__row { gap: var(--space-lg); }
+}
+@media (max-width: 64rem) {
+  .menu-btn { display: inline-flex; }
+  .topnav__fee { margin-left: auto; }
+  .site-nav { position: absolute; left: 0; right: 0; top: 100%; display: none; margin: 0; background: var(--color-paper); border-bottom: 1px solid var(--color-rule); box-shadow: 0 20px 40px rgba(0, 0, 0, 0.12); }
+  .site-nav.is-open { display: block; }
+  .site-nav ul { flex-direction: column; gap: 0; padding: var(--space-sm) var(--gutter) var(--space-lg); }
+  .site-nav a { display: block; padding-block: var(--space-sm); font-size: var(--text-lg); }
+  .site-nav .nav-extra { display: block; }
+}
+@media (max-width: 40rem) {
+  .topnav__logo img { width: 140px; }
+  .topnav__row { gap: var(--space-sm); min-height: 64px; }
+  .topnav__fee { display: none; }
+  .langs { margin-left: auto; }
+}
+
+/* tuning after the first full pass */
+.ph__photo { height: clamp(220px, 30vw, 400px); }
+.ph__band .container { padding-top: 0; }
+.page-head { background: var(--th-bg); color: var(--th-ink); }
+.page-head h1, .page-head .lead, .page-head .crumbs, .page-head .crumbs a { color: var(--th-ink); }
+.page-head p { color: var(--th-ink-2); }
+.ledge__plate { background: var(--th-bg); border-radius: var(--radius-card); }
+.ledge__plate h1, .ledge__plate .lead, .ledge__plate p, .ledge__plate .crumbs, .ledge__plate .crumbs a { color: var(--th-ink); }

@@ -8,136 +8,139 @@
 <meta name="description" content="STINAPA beheert het Bonaire National Marine Park en Washington Slagbaai National Park. Betaal je natuurbijdrage, plan je bezoek en lees de regels.">
 <link rel="alternate" hreflang="en" href="../"><link rel="alternate" hreflang="pap" href="../pap/"><link rel="alternate" hreflang="nl" href="../nl/">
 <link rel="icon" href="../img/favicon.png">
+<link rel="preload" href="../fonts/LemonMilkBold.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@400;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../style.css">
-
+<link rel="stylesheet" href="../brand.css">
+<link rel="stylesheet" href="../css/home.css">
 </head>
-<body>
+<body data-theme="slate">
 <a class="skip" href="#main">Skip to content</a>
 
 <div class="concept-bar"><div class="container"><p>Concept van Salty Code Studio. Niet de officiële website van STINAPA.</p></div></div>
-<header class="masthead">
-  <div class="container masthead__util">
-    <nav class="langs" aria-label="Taal"><a href="../" hreflang="en" lang="en">English</a><a href="../pap/" hreflang="pap" lang="pap">Papiamentu</a><a href="../nl/" hreflang="nl" lang="nl" aria-current="true">Nederlands</a></nav>
-    <div class="util-links">
-      <a href="../nl/contact/">Vraag het ons</a>
-      <a href="https://wa.me/5997778444" class="wa"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21l1.65-3.8a9 9 0 1 1 3.4 2.9L3 21"/><path d="M9 10a.5.5 0 0 0 1 0V9a.5.5 0 0 0-1 0v1a5 5 0 0 0 5 5h1a.5.5 0 0 0 0-1h-1a.5.5 0 0 0 0 1"/></svg><span class="wa-label">WhatsApp</span></a>
-      <a href="../donate/">Doneren</a>
-    </div>
+<header class="topnav">
+  <div class="container topnav__row">
+    <a class="topnav__logo" href="../nl/" aria-label="STINAPA Bonaire, home"><img src="../img/logo.svg" alt="" width="244" height="46"></a>
+    <nav id="site-nav" class="site-nav" aria-label="Main"><ul><li><a href="../bonaire-national-marine-park/">Mariene park</a></li><li><a href="../nl/washington-slagbaai-national-park/">Washington Slagbaai</a></li><li><a href="../rules-and-regulations/">Regels</a></li><li><a href="../nature-projects/">Natuur</a></li><li><a href="../education/">Educatie</a></li><li><a href="../organization/">Over ons</a></li><li class="nav-extra"><a href="../nl/contact/">Vraag het ons</a></li><li class="nav-extra"><a href="../donate/">Doneren</a></li></ul></nav>
+    <nav class="langs" aria-label="Taal"><a href="../" hreflang="en" lang="en" title="English">EN</a><a href="../pap/" hreflang="pap" lang="pap" title="Papiamentu">PAP</a><a href="../nl/" hreflang="nl" lang="nl" title="Nederlands" aria-current="true">NL</a></nav>
+    <a class="btn btn--primary btn--sm topnav__fee" href="../nl/nature-fee/">Natuurbijdrage betalen</a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span class="visually-hidden">Menu</span></button>
   </div>
-  <div class="container masthead__brand">
-    <a class="brand" href="../nl/" aria-label="STINAPA Bonaire, home"><img src="../img/logo.svg" alt="" width="244" height="46"></a>
-  </div>
-  <div class="masthead__bar">
-    <div class="container masthead__row">
-      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
-      <nav id="site-nav" class="site-nav" aria-label="Main">
-        <ul><li><a href="../bonaire-national-marine-park/">Mariene park</a></li><li><a href="../nl/washington-slagbaai-national-park/">Washington Slagbaai</a></li><li><a href="../rules-and-regulations/">Regels</a></li><li><a href="../nature-projects/">Natuur</a></li><li><a href="../education/">Educatie</a></li><li><a href="../organization/">Over ons</a></li></ul>
-      </nav>
-      <a class="btn btn--primary btn--sm" href="../nl/nature-fee/">Natuurbijdrage betalen</a>
-    </div>
-  </div>
-  
 </header>
 <main id="main">
 
-<section class="ledge" aria-labelledby="hero-h">
-  <div class="ledge__img"><img src="../img/site-klein-aerial-top.webp" alt="Looking straight down on the white beach of Klein Bonaire, with turquoise shallows and the reef edge" width="2400" height="1599" fetchpriority="high" decoding="async" style="object-position:50% 55%"></div>
-  <div class="container ledge__inner">
-    <div class="ledge__plate">
-      <h1 id="hero-h">Elk strand hier is een nationaal park.</h1>
-      <p class="lead">Eén natuurbijdrage van $40 dekt de hele zee en Washington Slagbaai.</p>
-      <div class="actions">
-        <a class="btn btn--primary" href="https://stinapa.bonairenaturefee.org/purchase-nature">Betaal je natuurbijdrage</a>
-        <a class="btn btn--ghost" href="#fee">Moet ik betalen?</a>
-      </div>
+<section class="hero" aria-labelledby="h1">
+  <div class="hero__img"><img src="../img/site-klein-aerial-top.webp" alt="Looking straight down on the white beach of Klein Bonaire and the reef edge" width="2400" height="1599" fetchpriority="high" decoding="async"></div>
+  <div class="container hero__inner">
+    <h1 id="h1">Elk strand hier is een nationaal park</h1>
+    <p class="hero__line">Eén natuurbijdrage dekt de hele zee en Washington Slagbaai, het hele jaar.</p>
+    <div class="hero__actions">
+      <a class="btn btn--yellow" href="https://stinapa.bonairenaturefee.org/purchase-nature">Betaal je natuurbijdrage, $40</a>
+      <a class="btn btn--line" href="#parks">Ontdek de parken</a>
     </div>
   </div>
-  <p class="photo-credit">Klein Bonaire, deel van het mariene park. Foto: STINAPA.</p>
+  <p class="hero__credit">Klein Bonaire. Foto: STINAPA</p>
 </section>
 
-<section class="section section--l" id="fee" aria-labelledby="fee-h">
-  <div class="container">
-    <div class="head"><h2 id="fee-h">Heb je een natuurbijdrage nodig?</h2><p class="lead">Een paar tikken en je weet wat je betaalt.</p></div>
-    <div class="fee">
-      <div class="fee__facts">
-        <p class="fee__price">$40 <small>per persoon, per kalenderjaar</small></p>
-        <dl>
-          <div><dt>Geldt voor</dt><dd>Al het water rond Bonaire en Klein Bonaire, en Washington Slagbaai.</dd></div>
-          <div><dt>Geldig</dt><dd>1 januari tot 31 december</dd></div>
-          <div><dt>Cruisedag</dt><dd>$10 voor één dag</dd></div>
-          <div><dt>Neem mee</dt><dd>Je QR-code en een geldig ID</dd></div>
-        </dl>
-      </div>
-      <form class="checker" data-checker onsubmit="return false">
-        <fieldset><legend>Waar woon je?</legend><div class="choices"><label class="choice"><input type="radio" name="live" value="dc"><span>Aruba, Bonaire, Curaçao, Sint Maarten, Statia of Saba</span></label><label class="choice"><input type="radio" name="live" value="else" checked><span>Ergens anders</span></label></div></fieldset>
+<section class="parks arch-top" id="parks" aria-label="De twee nationale parken">
+  <a class="park park--marine" href="../bonaire-national-marine-park/">
+    <img src="../img/site-hawksbill-coral.webp" alt="A hawksbill turtle above a coral head" width="1600" height="1067" loading="lazy" decoding="async">
+    <div class="park__band">
+      <svg class="curve curve--park" viewBox="0 14.4 30 6.8" preserveAspectRatio="none" aria-hidden="true"><path d="M0 14.56C6.23 16.52 8.26 21 14.9 21C21.18 21 24.88 17 30 14.89V30H0Z"/></svg>
+      <h2>Bonaire National Marine Park</h2>
+      <p>De hele kust tot 60 meter diep. 86 duikplekken, rif, zeegras en mangroven.</p>
+      <div class="park__meta"><span class="park__go">Plan een duik of een zwempartij</span></div>
+    </div>
+  </a>
+  <a class="park park--wsnp" href="../nl/washington-slagbaai-national-park/">
+    <img src="../img/site-wsnp-hills.webp" alt="Cactus, hills and a red dirt road in Washington Slagbaai" width="2000" height="1333" loading="lazy" decoding="async">
+    <div class="park__band" data-park data-l-open="Nu open" data-l-closed="Nu gesloten" data-l-monday="Vandaag gesloten" data-l-opens="Gaat open" data-l-until="Toegang tot 14:30" data-l-after="Geen toegang meer na 14:30">
+      <svg class="curve curve--park curve--hill" viewBox="0 9.5 30 15" preserveAspectRatio="none" aria-hidden="true"><path d="M0 9.65C10.77 10.22 18.37 21.22 30 24.37V30H0Z"/></svg>
+      <h2>Washington Slagbaai National Park</h2>
+      <p>4.286 hectare cactus, zoutpannen en flamingo’s. Dinsdag t/m zondag, 8:00 tot 17:00.</p>
+      <div class="park__meta"><span class="tag" data-park-tag>Open dinsdag t/m zondag</span><span data-park-line>Laatste toegang 14:30</span><span class="park__go">Plan een bezoek</span></div>
+    </div>
+  </a>
+</section>
+
+<section class="hfee arch-top" id="fee" aria-labelledby="fee-h">
+  <div class="container hfee__grid">
+    <div class="coin-stage">
+      <button class="coin" type="button" aria-label="Draai de natuurtag om" aria-pressed="false" data-coin>
+        <span class="coin__face coin__front">
+          <svg viewBox="0 0 200 200" aria-hidden="true">
+            <defs><path id="ring" d="M100,100 m-78,0 a78,78 0 1,1 156,0 a78,78 0 1,1 -156,0"/></defs>
+            <circle cx="100" cy="100" r="96" class="coin__rim"/><circle cx="100" cy="100" r="88" class="coin__disc"/><circle cx="100" cy="100" r="66" class="coin__line"/>
+            <text class="coin__ring"><textPath href="#ring" startOffset="0" textLength="482" lengthAdjust="spacing">NATURE IS OUR LIVELIHOOD · BONAIRE NATIONAL PARKS ·</textPath></text>
+          </svg>
+          <img src="../img/logo.svg" alt="" width="244" height="46" class="coin__logo">
+        </span>
+        <span class="coin__face coin__back" aria-hidden="true">
+          <svg viewBox="0 0 200 200"><circle cx="100" cy="100" r="96" class="coin__rim"/><circle cx="100" cy="100" r="88" class="coin__disc"/><circle cx="100" cy="100" r="66" class="coin__line"/></svg>
+          <span class="coin__value">$40</span><span class="coin__year">2026</span>
+        </span>
+      </button>
+      <span class="coin-shadow" aria-hidden="true"></span>
+    </div>
+    <div class="hfee__text">
+      <h2 id="fee-h">Betaal je natuurbijdrage</h2>
+      <p class="hfee__small">Eén tag voor de zee en Washington Slagbaai. $40 per persoon, geldig januari tot december. Cruisedag $10.</p>
+      <form class="checker" data-checker onsubmit="return false" aria-label="Moet ik betalen?">
+        <fieldset><legend>Waar woon je?</legend><div class="choices"><label class="choice"><input type="radio" name="live" value="dc"><span>Caribisch Nederland</span></label><label class="choice"><input type="radio" name="live" value="else" checked><span>Ergens anders</span></label></div></fieldset>
         <fieldset><legend>Hoe oud ben je?</legend><div class="choices"><label class="choice"><input type="radio" name="age" value="kid"><span>Onder de 13</span></label><label class="choice"><input type="radio" name="age" value="adult" checked><span>13 of ouder</span></label></div></fieldset>
         <fieldset data-dive hidden><legend>Ga je duiken?</legend><div class="choices"><label class="choice"><input type="radio" name="dive" value="yes"><span>Ja</span></label><label class="choice"><input type="radio" name="dive" value="no" checked><span>Nee</span></label></div></fieldset>
-        <fieldset><legend>Hoe lang ben je hier?</legend><div class="choices"><label class="choice"><input type="radio" name="how" value="stay" checked><span>Ik verblijf op het eiland</span></label><label class="choice"><input type="radio" name="how" value="cruise"><span>Eén dag, van een cruiseschip</span></label></div></fieldset>
+        <fieldset><legend>Hoe lang ben je hier?</legend><div class="choices"><label class="choice"><input type="radio" name="how" value="stay" checked><span>Ik verblijf op het eiland</span></label><label class="choice"><input type="radio" name="how" value="cruise"><span>Eén cruisedag</span></label></div></fieldset>
         <div class="verdict" role="status" aria-live="polite"
-             data-full="$40|Geldig tot 31 december. Je QR-code komt per mail."
-             data-cruise="$10|De cruisebijdrage geldt één dag in beide parken."
-             data-res="Gratis|Inwoners van de zes eilanden betalen niet. Neem je officiële ID mee."
-             data-kid="Gratis|Kinderen onder de 13 betalen niet, tenzij ze duiken.">
+             data-full="$40|Geldig tot 31 december. Je QR-code komt per mail." data-cruise="$10|De cruisebijdrage geldt één dag in beide parken."
+             data-res="Gratis|Inwoners van de zes eilanden betalen niet. Neem je officiële ID mee." data-kid="Gratis|Kinderen onder de 13 betalen niet, tenzij ze duiken.">
           <p class="verdict__amount" data-amount>$40</p>
           <p class="verdict__why" data-why>Geldig tot 31 december. Je QR-code komt per mail.</p>
-          <div class="actions">
-            <a class="btn btn--primary" data-paybtn href="https://stinapa.bonairenaturefee.org/purchase-nature">Online betalen</a>
-            <a class="btn" href="#ask">QR-code kwijt?</a>
-          </div>
+          <div class="actions"><a class="btn btn--yellow" data-paybtn href="https://stinapa.bonairenaturefee.org/purchase-nature">Online betalen</a><a href="#ask">QR-code kwijt?</a></div>
         </div>
       </form>
     </div>
   </div>
 </section>
 
-<section class="section section--band" aria-labelledby="places-h">
+<section class="now" aria-labelledby="now-h">
   <div class="container">
-    <div class="head"><h2 id="places-h">Plekken waar wij voor zorgen</h2><p class="lead">Twee nationale parken, vier Ramsar-wetlands, 86 duikplekken.</p></div>
-    <div class="rail" tabindex="0" aria-label="Plekken waar wij voor zorgen"><a class="place" href="../bonaire-national-marine-park/klein-bonaire/"><div class="photo"><img src="../img/klein-bonaire-beach-01.webp" alt="" width="1280" height="720" loading="lazy" decoding="async" style="object-position:40% 50%"></div><h3>Klein Bonaire</h3><p>Een onbewoond eilandje, 800 meter uit de kust.</p></a><a class="place" href="../bonaire-national-marine-park/lac-bay/"><div class="photo"><img src="../img/kayaks-mangroves-lac-01.webp" alt="" width="1280" height="720" loading="lazy" decoding="async" style="object-position:35% 50%"></div><h3>Lac Bay</h3><p>Het grootste mangrovebos van Caribisch Nederland.</p></a><a class="place" href="../nl/washington-slagbaai-national-park/"><div class="photo"><img src="../img/boka-slagbaai-plantation-aerial-01.webp" alt="" width="1280" height="720" loading="lazy" decoding="async" style="object-position:60% 50%"></div><h3>Washington Slagbaai</h3><p>Twee voormalige plantages in het noorden van het eiland.</p></a><a class="place" href="../bonaire-national-marine-park/coastal-waters/"><div class="photo"><img src="../img/sea-fan-reef-01.webp" alt="" width="1280" height="720" loading="lazy" decoding="async" style="object-position:50% 50%"></div><h3>Kustwateren</h3><p>Van de hoogwaterlijn tot 60 meter diep.</p></a><a class="place" href="../bonaire-national-marine-park/dive-map/"><div class="photo"><img src="../img/fish-school-reef-01.webp" alt="" width="1280" height="720" loading="lazy" decoding="async" style="object-position:50% 50%"></div><h3>Duikkaart</h3><p>86 openbare duikplekken, vanaf de kant of per boot.</p></a><a class="place" href="../bonaire-national-marine-park/ramsar-sites/"><div class="photo"><img src="../img/flamingos-mangrove-01.webp" alt="" width="1280" height="720" loading="lazy" decoding="async" style="object-position:30% 50%"></div><h3>Ramsar-gebieden</h3><p>Lac en Klein Bonaire, wetlands van wereldbelang.</p></a><a class="place" href="../washington-slagbaai-national-park/camping/"><div class="photo"><img src="../img/salina-slagbaai-aerial-01.webp" alt="" width="1280" height="720" loading="lazy" decoding="async" style="object-position:50% 50%"></div><h3>Kamperen in Slagbaai</h3><p>Drie cabins aan de lagune. Wakker worden met flamingo&#x27;s.</p></a></div>
-  </div>
-</section>
-
-<section class="section section--l" aria-labelledby="today-h">
-  <div class="container">
-    <div class="head"><h2 id="today-h">Washington Slagbaai vandaag</h2><p class="lead">4.286 hectare in het noordwesten, beschermd sinds 1969.</p></div>
-    <div class="today">
-      <figure class="photo" style="margin:0"><img src="../img/ranger-trail-wsnp-01.webp" alt="A STINAPA ranger walking a dirt road through Washington Slagbaai" width="1920" height="858" loading="lazy" decoding="async" style="object-position:50% 45%"></figure>
-      <div class="today__panel" data-park
-           data-l-open="Nu open" data-l-closed="Nu gesloten" data-l-monday="Vandaag gesloten" data-l-opens="Gaat open" data-l-until="Toegang tot 14:30" data-l-after="Geen toegang meer na 14:30">
-        <div class="today__status"><span class="tag tag--in" data-park-tag>Open dinsdag t/m zondag</span><strong data-park-line>Laatste toegang 14:30</strong></div>
-        <table class="hours"><caption class="visually-hidden">Washington Slagbaai vandaag</caption><tbody><tr data-dow="1"><th scope="row">Maandag</th><td>Gesloten</td></tr><tr data-dow="2"><th scope="row">Dinsdag</th><td>8:00 tot 17:00</td></tr><tr data-dow="3"><th scope="row">Woensdag</th><td>8:00 tot 17:00</td></tr><tr data-dow="4"><th scope="row">Donderdag</th><td>8:00 tot 17:00</td></tr><tr data-dow="5"><th scope="row">Vrijdag</th><td>8:00 tot 17:00</td></tr><tr data-dow="6"><th scope="row">Zaterdag</th><td>8:00 tot 17:00</td></tr><tr data-dow="0"><th scope="row">Zondag</th><td>8:00 tot 17:00</td></tr></tbody></table>
-        <p style="margin:0;color:var(--color-muted);font-size:var(--text-sm)">Dicht op feestdagen en soms na zware regen. <span class="tag tag--out">Niet duiken in het park</span></p>
-        <div><h3 style="font-size:var(--text-lg);margin:0 0 var(--space-sm)">Neem mee</h3><ul class="checklist"><li>Een auto met vier wielen en hoge bodemvrijheid</li><li>Genoeg water, eten en snacks</li><li>Zonnebrand, zonnebril en een hoed</li><li>Je natuurbijdrage en ID</li></ul></div>
-        <div class="actions"><a class="btn btn--primary" href="../nl/washington-slagbaai-national-park/">Plan je parkbezoek</a></div>
-      </div>
+    <div class="now__head"><h2 id="now-h">Nu in de parken</h2></div>
+    <div class="tiles">
+      <a class="tile tile--big" href="../bonaire-national-marine-park/"><img src="../img/site-brain-coral.webp" alt="A brain coral, half of it bleached white" width="1600" height="1200" loading="lazy" decoding="async">
+        <div class="tile__body"><span class="chip chip--red">Graag doen</span><h3>Koraalziekte op het rif</h3><p>Ontsmet je spullen voor je eerste en na je laatste duik.</p></div></a>
+      <a class="tile" href="../rules-and-regulations/fishing/"><img src="../img/lionfish-reef-01.webp" alt="A lionfish on the reef" width="1280" height="720" loading="lazy" decoding="async">
+        <div class="tile__body"><span class="tag" data-season="11-01,04-30" data-labels="Open|Dicht">Open</span><h3>Kreeftenseizoen</h3><p>1 november tot 30 april.</p></div></a>
+      <a class="tile" href="../bonaire-national-marine-park/"><img src="../img/boka-slagbaai-plantation-aerial-01.webp" alt="Boka Slagbaai from the air" width="1280" height="720" loading="lazy" decoding="async">
+        <div class="tile__body"><span class="chip chip--white">Dicht voor duiken</span><h3>Niet duiken in Washington Slagbaai</h3><p>Snorkelen en zwemmen mag wel.</p></div></a>
     </div>
   </div>
 </section>
 
-<section class="section section--ink" aria-labelledby="stmt-h">
-  <div class="container statement-row">
-    <h2 id="stmt-h" class="statement">Jouw bijdrage betaalt boeien, patrouilles en onderzoek op het rif.</h2>
-    <div style="display:grid;gap:var(--space-md);justify-items:start"><p>STINAPA beschermt de natuur van Bonaire sinds 1962, als stichting voor het eiland.</p><a class="btn btn--light" href="../organization/">Wat we doen</a></div>
+<section class="film" aria-labelledby="film-h">
+  <div class="container film__grid">
+    <div><h2 id="film-h">Bekijk het park voor je gaat</h2><p>Een virtuele tour door Washington Slagbaai, door onze rangers.</p></div>
+    <button class="lite" type="button" data-yt="h7gwevFatIc" aria-label="Speel de virtuele tour van Washington Slagbaai af op YouTube">
+      <img src="../img/salina-brandaris-aerial-01.webp" alt="" width="1280" height="720" loading="lazy" decoding="async">
+      <span class="lite__play">Speel de tour af</span>
+    </button>
   </div>
 </section>
 
-<section class="section" aria-labelledby="now-h">
-  <div class="container">
-    <div class="head head--stack"><h2 id="now-h">Nu in de parken</h2></div>
-    <div class="rows"><div class="row"><h3><a href="../bonaire-national-marine-park/">Koraalziekte op het rif</a></h3><p>Ontsmet je spullen voor je eerste en na je laatste duik.</p><span class="tag tag--on"  data-labels="Open|Dicht">Graag doen</span></div><div class="row"><h3><a href="../bonaire-national-marine-park/">Duiken in Washington Slagbaai</a></h3><p>Nog dicht voor duiken. Open voor de rest.</p><span class="tag tag--out"  data-labels="Open|Dicht">Dicht</span></div><div class="row"><h3><a href="../rules-and-regulations/fishing/">Kreeftenseizoen</a></h3><p>Van 1 november tot 30 april, binnen de visregels.</p><span class="tag tag--in" data-season="11-01,04-30" data-labels="Open|Dicht">Open</span></div><div class="row"><h3><a href="../nl/nature-fee/">Natuurbijdrage dit jaar</a></h3><p>Geldig tot 31 december. De bijdrage voor volgend jaar start op 1 januari.</p><span class="tag tag--in"  data-labels="Open|Dicht">Geldig</span></div></div>
+<section class="people" aria-labelledby="people-h">
+  <div class="people__img"><img src="../img/site-junior-rangers-coast.webp" alt="Junior Rangers snorkelling off the rocky coast while a leader watches" width="1600" height="900" loading="lazy" decoding="async"></div>
+  <div class="people__text">
+    <svg class="people__sun" viewBox="0 0 30 30" preserveAspectRatio="xMaxYMax meet" aria-hidden="true"><path d="M6.32 30H30V6.21A35.57 35.57 0 0 0 6.32 30Z"/></svg>
+    <h2 id="people-h">Junior Rangers sinds 2009</h2>
+    <p>Tieners van 13 tot 21 leren elke week het rif en het park kennen, samen met onze rangers.</p>
+    <div class="people__links"><a class="btn btn--ink" href="../education/junior-rangers/">Word Junior Ranger</a><a class="btn btn--ink" href="../join-us/volunteering/">Vrijwilliger worden</a></div>
   </div>
 </section>
 
-<section class="section section--band" id="ask" aria-labelledby="ask-h">
-  <div class="container ask">
-    <div class="ask__side">
-      <h2 id="ask-h">Vragen die bezoekers ons stellen</h2>
-      <p>De antwoorden komen uit onze eigen regels en parkpagina’s, dus ze kloppen met wat de rangers je bij de ingang vertellen.</p>
-      <p>Geen antwoord? Vraag het een mens via WhatsApp.</p>
-    </div>
+<section class="hask" id="ask" aria-labelledby="ask-h">
+  <div class="container hask__grid">
+    <div><h2 id="ask-h">Vraag ons alles</h2><p>De antwoorden komen rechtstreeks uit onze regels en parkpagina’s. Geen antwoord? Iemand van ons team pakt het op via WhatsApp.</p></div>
     <div>
 <div class="ask__field">
   <label for="ask-q">Typ je vraag</label>
@@ -150,13 +153,23 @@
 </div></div>
   </div>
 </section>
+<script>
+document.querySelectorAll("[data-yt]").forEach((b) => b.addEventListener("click", () => {
+  const f = document.createElement("iframe");
+  f.src = "https://www.youtube-nocookie.com/embed/" + b.dataset.yt + "?autoplay=1";
+  f.title = b.getAttribute("aria-label"); f.allow = "autoplay; encrypted-media; picture-in-picture"; f.allowFullscreen = true;
+  b.replaceChildren(f);
+}, { once: true }));
+document.querySelectorAll("[data-coin]").forEach((b) => b.addEventListener("click", () => b.setAttribute("aria-pressed", String(b.getAttribute("aria-pressed") !== "true"))));
+</script>
 
 </main>
 
 <footer class="site-foot">
   <div class="container">
+    <div class="foot-squares"><img src="../img/sq-red.svg" alt="" width="40" height="40"><img src="../img/sq-green.svg" alt="" width="40" height="40"><img src="../img/sq-yellow.svg" alt="" width="40" height="40"><img src="../img/sq-blue.svg" alt="" width="40" height="40"></div>
     <p class="foot-statement">Jouw natuurbijdrage houdt rangers op het water en in het park.</p>
-    <a class="btn btn--light" href="../nl/nature-fee/">Natuurbijdrage betalen</a>
+    <a class="btn btn--primary" href="../nl/nature-fee/">Natuurbijdrage betalen</a>
     <div class="foot-cols">
       <div><h2 class="foot-h">Bezoek</h2><ul><li><a href="../bonaire-national-marine-park/">Bonaire National Marine Park</a></li><li><a href="../nl/washington-slagbaai-national-park/">Washington Slagbaai National Park</a></li><li><a href="../washington-slagbaai-national-park/camping/">Kamperen in Slagbaai</a></li><li><a href="../bonaire-national-marine-park/dive-map/">Duikkaart</a></li><li><a href="../rules-and-regulations/">Regels</a></li></ul></div><div><h2 class="foot-h">Leer</h2><ul><li><a href="../nature-projects/">Natuurprojecten</a></li><li><a href="../education/">Educatie</a></li><li><a href="../education/junior-rangers/">Junior Rangers</a></li><li><a href="../nature-projects/research-monitoring/">Onderzoek</a></li><li><a href="../legislation/">Vergunningen en wetgeving</a></li></ul></div><div><h2 class="foot-h">STINAPA</h2><ul><li><a href="../organization/">Over STINAPA</a></li><li><a href="../organization/staff/">Ons team</a></li><li><a href="../organization/stinapa-documents/">Documenten</a></li><li><a href="../join-us/">Werken bij ons</a></li><li><a href="../news/">Nieuws</a></li></ul></div>
       <div>

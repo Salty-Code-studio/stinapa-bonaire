@@ -8,136 +8,139 @@
 <meta name="description" content="STINAPA ta kuida Parke Nashonal Marino di Boneiru i Parke Nashonal Washington Slagbaai. Paga bo nature fee, planifiká bo bishita i siña e reglanan.">
 <link rel="alternate" hreflang="en" href="../"><link rel="alternate" hreflang="pap" href="../pap/"><link rel="alternate" hreflang="nl" href="../nl/">
 <link rel="icon" href="../img/favicon.png">
+<link rel="preload" href="../fonts/LemonMilkBold.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@400;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../style.css">
-
+<link rel="stylesheet" href="../brand.css">
+<link rel="stylesheet" href="../css/home.css">
 </head>
-<body>
+<body data-theme="slate">
 <a class="skip" href="#main">Skip to content</a>
 
 <div class="concept-bar"><div class="container"><p>Konsepto di Salty Code Studio. No ta e website ofisial di STINAPA.</p></div></div>
-<header class="masthead">
-  <div class="container masthead__util">
-    <nav class="langs" aria-label="Idioma"><a href="../" hreflang="en" lang="en">English</a><a href="../pap/" hreflang="pap" lang="pap" aria-current="true">Papiamentu</a><a href="../nl/" hreflang="nl" lang="nl">Nederlands</a></nav>
-    <div class="util-links">
-      <a href="../pap/contact/">Puntra nos</a>
-      <a href="https://wa.me/5997778444" class="wa"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21l1.65-3.8a9 9 0 1 1 3.4 2.9L3 21"/><path d="M9 10a.5.5 0 0 0 1 0V9a.5.5 0 0 0-1 0v1a5 5 0 0 0 5 5h1a.5.5 0 0 0 0-1h-1a.5.5 0 0 0 0 1"/></svg><span class="wa-label">WhatsApp</span></a>
-      <a href="../donate/">Duna</a>
-    </div>
+<header class="topnav">
+  <div class="container topnav__row">
+    <a class="topnav__logo" href="../pap/" aria-label="STINAPA Bonaire, paginá prinsipal"><img src="../img/logo.svg" alt="" width="244" height="46"></a>
+    <nav id="site-nav" class="site-nav" aria-label="Main"><ul><li><a href="../bonaire-national-marine-park/">Parke Marino</a></li><li><a href="../pap/washington-slagbaai-national-park/">Washington Slagbaai</a></li><li><a href="../rules-and-regulations/">Reglanan</a></li><li><a href="../nature-projects/">Naturalesa</a></li><li><a href="../education/">Edukashon</a></li><li><a href="../organization/">Tokante nos</a></li><li class="nav-extra"><a href="../pap/contact/">Puntra nos</a></li><li class="nav-extra"><a href="../donate/">Duna</a></li></ul></nav>
+    <nav class="langs" aria-label="Idioma"><a href="../" hreflang="en" lang="en" title="English">EN</a><a href="../pap/" hreflang="pap" lang="pap" title="Papiamentu" aria-current="true">PAP</a><a href="../nl/" hreflang="nl" lang="nl" title="Nederlands">NL</a></nav>
+    <a class="btn btn--primary btn--sm topnav__fee" href="../pap/nature-fee/">Paga bo nature fee</a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span class="visually-hidden">Menu</span></button>
   </div>
-  <div class="container masthead__brand">
-    <a class="brand" href="../pap/" aria-label="STINAPA Bonaire, paginá prinsipal"><img src="../img/logo.svg" alt="" width="244" height="46"></a>
-  </div>
-  <div class="masthead__bar">
-    <div class="container masthead__row">
-      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
-      <nav id="site-nav" class="site-nav" aria-label="Main">
-        <ul><li><a href="../bonaire-national-marine-park/">Parke Marino</a></li><li><a href="../pap/washington-slagbaai-national-park/">Washington Slagbaai</a></li><li><a href="../rules-and-regulations/">Reglanan</a></li><li><a href="../nature-projects/">Naturalesa</a></li><li><a href="../education/">Edukashon</a></li><li><a href="../organization/">Tokante nos</a></li></ul>
-      </nav>
-      <a class="btn btn--primary btn--sm" href="../pap/nature-fee/">Paga bo nature fee</a>
-    </div>
-  </div>
-  
 </header>
 <main id="main">
 
-<section class="ledge" aria-labelledby="hero-h">
-  <div class="ledge__img"><img src="../img/site-klein-aerial-top.webp" alt="Looking straight down on the white beach of Klein Bonaire, with turquoise shallows and the reef edge" width="2400" height="1599" fetchpriority="high" decoding="async" style="object-position:50% 55%"></div>
-  <div class="container ledge__inner">
-    <div class="ledge__plate">
-      <h1 id="hero-h">Kada playa aki ta un parke nashonal.</h1>
-      <p class="lead">Un nature fee di $40 ta kubri henter laman i Washington Slagbaai.</p>
-      <div class="actions">
-        <a class="btn btn--primary" href="https://stinapa.bonairenaturefee.org/purchase-nature">Paga bo nature fee</a>
-        <a class="btn btn--ghost" href="#fee">Mi mester paga?</a>
-      </div>
+<section class="hero" aria-labelledby="h1">
+  <div class="hero__img"><img src="../img/site-klein-aerial-top.webp" alt="Looking straight down on the white beach of Klein Bonaire and the reef edge" width="2400" height="1599" fetchpriority="high" decoding="async"></div>
+  <div class="container hero__inner">
+    <h1 id="h1">Kada playa aki ta un parke nashonal</h1>
+    <p class="hero__line">Un nature fee ta kubri henter laman i Washington Slagbaai, henter aña.</p>
+    <div class="hero__actions">
+      <a class="btn btn--yellow" href="https://stinapa.bonairenaturefee.org/purchase-nature">Paga bo nature fee, $40</a>
+      <a class="btn btn--line" href="#parks">Eksplorá e parkenan</a>
     </div>
   </div>
-  <p class="photo-credit">Klein Bonaire, parti di e parke marino. Potret: STINAPA.</p>
+  <p class="hero__credit">Klein Bonaire. Potret: STINAPA</p>
 </section>
 
-<section class="section section--l" id="fee" aria-labelledby="fee-h">
-  <div class="container">
-    <div class="head"><h2 id="fee-h">Bo mester un nature fee?</h2><p class="lead">Un par di klek i bo ta sa kuantu bo mester paga.</p></div>
-    <div class="fee">
-      <div class="fee__facts">
-        <p class="fee__price">$40 <small>pa persona, pa aña kalendario</small></p>
-        <dl>
-          <div><dt>Ta kubri</dt><dd>Tur awa rònt di Boneiru i Klein Bonaire, i Washington Slagbaai.</dd></div>
-          <div><dt>Bálido</dt><dd>1 di yanüari te 31 di desèmber</dd></div>
-          <div><dt>Dia di krusero</dt><dd>$10 pa un dia</dd></div>
-          <div><dt>Trese</dt><dd>Bo QR code i un identifikashon bálido</dd></div>
-        </dl>
-      </div>
-      <form class="checker" data-checker onsubmit="return false">
-        <fieldset><legend>Unda bo ta biba?</legend><div class="choices"><label class="choice"><input type="radio" name="live" value="dc"><span>Aruba, Boneiru, Kòrsou, Sint Maarten, Statia òf Saba</span></label><label class="choice"><input type="radio" name="live" value="else" checked><span>Otro kaminda</span></label></div></fieldset>
+<section class="parks arch-top" id="parks" aria-label="E dos parkenan nashonal">
+  <a class="park park--marine" href="../bonaire-national-marine-park/">
+    <img src="../img/site-hawksbill-coral.webp" alt="A hawksbill turtle above a coral head" width="1600" height="1067" loading="lazy" decoding="async">
+    <div class="park__band">
+      <svg class="curve curve--park" viewBox="0 14.4 30 6.8" preserveAspectRatio="none" aria-hidden="true"><path d="M0 14.56C6.23 16.52 8.26 21 14.9 21C21.18 21 24.88 17 30 14.89V30H0Z"/></svg>
+      <h2>Parke Nashonal Marino di Boneiru</h2>
+      <p>Henter kosta te 60 meter hundu. 86 sitio di bula, rif, yerba di laman i mangel.</p>
+      <div class="park__meta"><span class="park__go">Planifiká un bulamentu òf un landamentu</span></div>
+    </div>
+  </a>
+  <a class="park park--wsnp" href="../pap/washington-slagbaai-national-park/">
+    <img src="../img/site-wsnp-hills.webp" alt="Cactus, hills and a red dirt road in Washington Slagbaai" width="2000" height="1333" loading="lazy" decoding="async">
+    <div class="park__band" data-park data-l-open="Habrí awor" data-l-closed="Será awor" data-l-monday="Será awe" data-l-opens="Ta habri" data-l-until="Entrada te 14:30" data-l-after="No tin entrada mas despues di 14:30">
+      <svg class="curve curve--park curve--hill" viewBox="0 9.5 30 15" preserveAspectRatio="none" aria-hidden="true"><path d="M0 9.65C10.77 10.22 18.37 21.22 30 24.37V30H0Z"/></svg>
+      <h2>Parke Nashonal Washington Slagbaai</h2>
+      <p>4.286 hektaria di kadushi, salina i flamingo. Djamars te djadumingu, 8:00 te 17:00.</p>
+      <div class="park__meta"><span class="tag" data-park-tag>Habrí djamars te djadumingu</span><span data-park-line>Último entrada 14:30</span><span class="park__go">Planifiká un bishita</span></div>
+    </div>
+  </a>
+</section>
+
+<section class="hfee arch-top" id="fee" aria-labelledby="fee-h">
+  <div class="container hfee__grid">
+    <div class="coin-stage">
+      <button class="coin" type="button" aria-label="Bira e nature tag" aria-pressed="false" data-coin>
+        <span class="coin__face coin__front">
+          <svg viewBox="0 0 200 200" aria-hidden="true">
+            <defs><path id="ring" d="M100,100 m-78,0 a78,78 0 1,1 156,0 a78,78 0 1,1 -156,0"/></defs>
+            <circle cx="100" cy="100" r="96" class="coin__rim"/><circle cx="100" cy="100" r="88" class="coin__disc"/><circle cx="100" cy="100" r="66" class="coin__line"/>
+            <text class="coin__ring"><textPath href="#ring" startOffset="0" textLength="482" lengthAdjust="spacing">NATURE IS OUR LIVELIHOOD · BONAIRE NATIONAL PARKS ·</textPath></text>
+          </svg>
+          <img src="../img/logo.svg" alt="" width="244" height="46" class="coin__logo">
+        </span>
+        <span class="coin__face coin__back" aria-hidden="true">
+          <svg viewBox="0 0 200 200"><circle cx="100" cy="100" r="96" class="coin__rim"/><circle cx="100" cy="100" r="88" class="coin__disc"/><circle cx="100" cy="100" r="66" class="coin__line"/></svg>
+          <span class="coin__value">$40</span><span class="coin__year">2026</span>
+        </span>
+      </button>
+      <span class="coin-shadow" aria-hidden="true"></span>
+    </div>
+    <div class="hfee__text">
+      <h2 id="fee-h">Paga bo nature fee</h2>
+      <p class="hfee__small">Un tag pa laman i Washington Slagbaai. $40 pa persona, bálido yanüari te desèmber. Dia di krusero $10.</p>
+      <form class="checker" data-checker onsubmit="return false" aria-label="Mi mester paga?">
+        <fieldset><legend>Unda bo ta biba?</legend><div class="choices"><label class="choice"><input type="radio" name="live" value="dc"><span>Karibe Hulandes</span></label><label class="choice"><input type="radio" name="live" value="else" checked><span>Otro kaminda</span></label></div></fieldset>
         <fieldset><legend>Kuantu aña bo tin?</legend><div class="choices"><label class="choice"><input type="radio" name="age" value="kid"><span>Bou di 13</span></label><label class="choice"><input type="radio" name="age" value="adult" checked><span>13 òf mas</span></label></div></fieldset>
         <fieldset data-dive hidden><legend>Bo ta bula ku tanki?</legend><div class="choices"><label class="choice"><input type="radio" name="dive" value="yes"><span>Si</span></label><label class="choice"><input type="radio" name="dive" value="no" checked><span>No</span></label></div></fieldset>
-        <fieldset><legend>Kuantu tempu bo ta aki?</legend><div class="choices"><label class="choice"><input type="radio" name="how" value="stay" checked><span>Mi ta keda riba isla</span></label><label class="choice"><input type="radio" name="how" value="cruise"><span>Un dia, for di un krusero</span></label></div></fieldset>
+        <fieldset><legend>Kuantu tempu bo ta aki?</legend><div class="choices"><label class="choice"><input type="radio" name="how" value="stay" checked><span>Mi ta keda riba isla</span></label><label class="choice"><input type="radio" name="how" value="cruise"><span>Un dia di krusero</span></label></div></fieldset>
         <div class="verdict" role="status" aria-live="polite"
-             data-full="$40|Bálido te 31 di desèmber. Bo QR code ta yega via email."
-             data-cruise="$10|E fee di krusero ta kubri un dia den tur dos parke."
-             data-res="Gratis|Habitantenan di e seis islanan no ta paga. Karga bo identifikashon ofisial."
-             data-kid="Gratis|Muchanan bou di 13 no ta paga, ku eksepshon si nan ta bula ku tanki.">
+             data-full="$40|Bálido te 31 di desèmber. Bo QR code ta yega via email." data-cruise="$10|E fee di krusero ta kubri un dia den tur dos parke."
+             data-res="Gratis|Habitantenan di e seis islanan no ta paga. Karga bo identifikashon ofisial." data-kid="Gratis|Muchanan bou di 13 no ta paga, ku eksepshon si nan ta bula ku tanki.">
           <p class="verdict__amount" data-amount>$40</p>
           <p class="verdict__why" data-why>Bálido te 31 di desèmber. Bo QR code ta yega via email.</p>
-          <div class="actions">
-            <a class="btn btn--primary" data-paybtn href="https://stinapa.bonairenaturefee.org/purchase-nature">Paga online</a>
-            <a class="btn" href="#ask">Bo a pèrdè bo QR code?</a>
-          </div>
+          <div class="actions"><a class="btn btn--yellow" data-paybtn href="https://stinapa.bonairenaturefee.org/purchase-nature">Paga online</a><a href="#ask">Bo a pèrdè bo QR code?</a></div>
         </div>
       </form>
     </div>
   </div>
 </section>
 
-<section class="section section--band" aria-labelledby="places-h">
+<section class="now" aria-labelledby="now-h">
   <div class="container">
-    <div class="head"><h2 id="places-h">Lugánan den nos kuido</h2><p class="lead">Dos parke nashonal, kuater wetland Ramsar, 86 sitio di bula.</p></div>
-    <div class="rail" tabindex="0" aria-label="Lugánan den nos kuido"><a class="place" href="../bonaire-national-marine-park/klein-bonaire/"><div class="photo"><img src="../img/klein-bonaire-beach-01.webp" alt="" width="1280" height="720" loading="lazy" decoding="async" style="object-position:40% 50%"></div><h3>Klein Bonaire</h3><p>Un islechi sin habitante, 800 meter for di kosta.</p></a><a class="place" href="../bonaire-national-marine-park/lac-bay/"><div class="photo"><img src="../img/kayaks-mangroves-lac-01.webp" alt="" width="1280" height="720" loading="lazy" decoding="async" style="object-position:35% 50%"></div><h3>Lac</h3><p>E mondi di mangel mas grandi di Karibe Hulandes.</p></a><a class="place" href="../pap/washington-slagbaai-national-park/"><div class="photo"><img src="../img/boka-slagbaai-plantation-aerial-01.webp" alt="" width="1280" height="720" loading="lazy" decoding="async" style="object-position:60% 50%"></div><h3>Washington Slagbaai</h3><p>Dos antiguo plantashon den nort di e isla.</p></a><a class="place" href="../bonaire-national-marine-park/coastal-waters/"><div class="photo"><img src="../img/sea-fan-reef-01.webp" alt="" width="1280" height="720" loading="lazy" decoding="async" style="object-position:50% 50%"></div><h3>Awanan di kosta</h3><p>For di marka di marea haltu te 60 meter hundu.</p></a><a class="place" href="../bonaire-national-marine-park/dive-map/"><div class="photo"><img src="../img/fish-school-reef-01.webp" alt="" width="1280" height="720" loading="lazy" decoding="async" style="object-position:50% 50%"></div><h3>Mapa di bula</h3><p>86 sitio públiko di bula, for di kosta òf ku boto.</p></a><a class="place" href="../bonaire-national-marine-park/ramsar-sites/"><div class="photo"><img src="../img/flamingos-mangrove-01.webp" alt="" width="1280" height="720" loading="lazy" decoding="async" style="object-position:30% 50%"></div><h3>Sitionan Ramsar</h3><p>Lac i Klein Bonaire, wetland di importansia mundial.</p></a><a class="place" href="../washington-slagbaai-national-park/camping/"><div class="photo"><img src="../img/salina-slagbaai-aerial-01.webp" alt="" width="1280" height="720" loading="lazy" decoding="async" style="object-position:50% 50%"></div><h3>Kampa na Slagbaai</h3><p>Tres kabaña banda di laguna. Lanta ku e flamingonan.</p></a></div>
-  </div>
-</section>
-
-<section class="section section--l" aria-labelledby="today-h">
-  <div class="container">
-    <div class="head"><h2 id="today-h">Washington Slagbaai awe</h2><p class="lead">4.286 hektaria den nortoeste, un santuario desde 1969.</p></div>
-    <div class="today">
-      <figure class="photo" style="margin:0"><img src="../img/ranger-trail-wsnp-01.webp" alt="A STINAPA ranger walking a dirt road through Washington Slagbaai" width="1920" height="858" loading="lazy" decoding="async" style="object-position:50% 45%"></figure>
-      <div class="today__panel" data-park
-           data-l-open="Habrí awor" data-l-closed="Será awor" data-l-monday="Será awe" data-l-opens="Ta habri" data-l-until="Entrada te 14:30" data-l-after="No tin entrada mas despues di 14:30">
-        <div class="today__status"><span class="tag tag--in" data-park-tag>Habrí djamars te djadumingu</span><strong data-park-line>Último entrada 14:30</strong></div>
-        <table class="hours"><caption class="visually-hidden">Washington Slagbaai awe</caption><tbody><tr data-dow="1"><th scope="row">Djaluna</th><td>Será</td></tr><tr data-dow="2"><th scope="row">Djamars</th><td>8:00 te 17:00</td></tr><tr data-dow="3"><th scope="row">Djarason</th><td>8:00 te 17:00</td></tr><tr data-dow="4"><th scope="row">Djaweps</th><td>8:00 te 17:00</td></tr><tr data-dow="5"><th scope="row">Djabierne</th><td>8:00 te 17:00</td></tr><tr data-dow="6"><th scope="row">Djasabra</th><td>8:00 te 17:00</td></tr><tr data-dow="0"><th scope="row">Djadumingu</th><td>8:00 te 17:00</td></tr></tbody></table>
-        <p style="margin:0;color:var(--color-muted);font-size:var(--text-sm)">Será riba dia di fiesta, i tin biaha despues di áwaseru fuerte. <span class="tag tag--out">No por bula ku tanki den e parke</span></p>
-        <div><h3 style="font-size:var(--text-lg);margin:0 0 var(--space-sm)">Trese ku bo</h3><ul class="checklist"><li>Un vehíkulo di kuater rueda, haltu bou</li><li>Hopi awa, kuminda i snek</li><li>Krema di solo, lensnan di solo i un sombré</li><li>Bo nature fee i identifikashon</li></ul></div>
-        <div class="actions"><a class="btn btn--primary" href="../pap/washington-slagbaai-national-park/">Planifiká bo bishita</a></div>
-      </div>
+    <div class="now__head"><h2 id="now-h">Awor aki den e parkenan</h2></div>
+    <div class="tiles">
+      <a class="tile tile--big" href="../bonaire-national-marine-park/"><img src="../img/site-brain-coral.webp" alt="A brain coral, half of it bleached white" width="1600" height="1200" loading="lazy" decoding="async">
+        <div class="tile__body"><span class="chip chip--red">Por fabor</span><h3>Malesa di koral ta riba rif</h3><p>Desinfektá bo ekipo promé ku bo promé bulamentu i despues di bo último.</p></div></a>
+      <a class="tile" href="../rules-and-regulations/fishing/"><img src="../img/lionfish-reef-01.webp" alt="A lionfish on the reef" width="1280" height="720" loading="lazy" decoding="async">
+        <div class="tile__body"><span class="tag" data-season="11-01,04-30" data-labels="Habrí|Será">Habrí</span><h3>Temporada di kref</h3><p>1 di novèmber te 30 di aprel.</p></div></a>
+      <a class="tile" href="../bonaire-national-marine-park/"><img src="../img/boka-slagbaai-plantation-aerial-01.webp" alt="Boka Slagbaai from the air" width="1280" height="720" loading="lazy" decoding="async">
+        <div class="tile__body"><span class="chip chip--white">Será pa bula</span><h3>No por bula ku tanki na Washington Slagbaai</h3><p>Snorkel i landa ta bon.</p></div></a>
     </div>
   </div>
 </section>
 
-<section class="section section--ink" aria-labelledby="stmt-h">
-  <div class="container statement-row">
-    <h2 id="stmt-h" class="statement">Bo fee ta paga pa boya, patrulla i investigashon riba rif.</h2>
-    <div style="display:grid;gap:var(--space-md);justify-items:start"><p>STINAPA ta protehá naturalesa di Boneiru desde 1962, komo un fundashon pa e isla.</p><a class="btn btn--light" href="../organization/">Kiko nos ta hasi</a></div>
+<section class="film" aria-labelledby="film-h">
+  <div class="container film__grid">
+    <div><h2 id="film-h">Mira e parke promé ku bo bai</h2><p>Un tur virtual di Washington Slagbaai, di nos rangernan.</p></div>
+    <button class="lite" type="button" data-yt="h7gwevFatIc" aria-label="Hunga e tur virtual di Washington Slagbaai riba YouTube">
+      <img src="../img/salina-brandaris-aerial-01.webp" alt="" width="1280" height="720" loading="lazy" decoding="async">
+      <span class="lite__play">Hunga e tur</span>
+    </button>
   </div>
 </section>
 
-<section class="section" aria-labelledby="now-h">
-  <div class="container">
-    <div class="head head--stack"><h2 id="now-h">Awor aki den e parkenan</h2></div>
-    <div class="rows"><div class="row"><h3><a href="../bonaire-national-marine-park/">Malesa di koral riba rif</a></h3><p>Desinfektá bo ekipo promé ku bo promé bulamentu i despues di bo último.</p><span class="tag tag--on"  data-labels="Habrí|Será">Por fabor</span></div><div class="row"><h3><a href="../bonaire-national-marine-park/">Bula den Washington Slagbaai</a></h3><p>Ainda será pa bula ku tanki. Habrí pa tur otro kos.</p><span class="tag tag--out"  data-labels="Habrí|Será">Será</span></div><div class="row"><h3><a href="../rules-and-regulations/fishing/">Temporada di kref</a></h3><p>Di 1 di novèmber te 30 di aprel, den e reglanan di piska.</p><span class="tag tag--in" data-season="11-01,04-30" data-labels="Habrí|Será">Habrí</span></div><div class="row"><h3><a href="../pap/nature-fee/">Nature fee di e aña aki</a></h3><p>Bálido te 31 di desèmber. E fee di aña ku ta bini ta kuminsá 1 di yanüari.</p><span class="tag tag--in"  data-labels="Habrí|Será">Bálido</span></div></div>
+<section class="people" aria-labelledby="people-h">
+  <div class="people__img"><img src="../img/site-junior-rangers-coast.webp" alt="Junior Rangers snorkelling off the rocky coast while a leader watches" width="1600" height="900" loading="lazy" decoding="async"></div>
+  <div class="people__text">
+    <svg class="people__sun" viewBox="0 0 30 30" preserveAspectRatio="xMaxYMax meet" aria-hidden="true"><path d="M6.32 30H30V6.21A35.57 35.57 0 0 0 6.32 30Z"/></svg>
+    <h2 id="people-h">Junior Rangers desde 2009</h2>
+    <p>Hóbennan di 13 te 21 aña ta siña tokante rif i parke, tur siman, ku nos rangernan.</p>
+    <div class="people__links"><a class="btn btn--ink" href="../education/junior-rangers/">Bira Junior Ranger</a><a class="btn btn--ink" href="../join-us/volunteering/">Boluntario</a></div>
   </div>
 </section>
 
-<section class="section section--band" id="ask" aria-labelledby="ask-h">
-  <div class="container ask">
-    <div class="ask__side">
-      <h2 id="ask-h">Preguntanan ku bishitante ta hasi nos</h2>
-      <p>E kontestanan ta sali for di nos mes reglanan i paginanan di parke, pues nan ta kuadra ku loke e rangernan ta bisa bo na porta.</p>
-      <p>No tin kontesta aki? Puntra un persona via WhatsApp.</p>
-    </div>
+<section class="hask" id="ask" aria-labelledby="ask-h">
+  <div class="container hask__grid">
+    <div><h2 id="ask-h">Puntra nos kualke kos</h2><p>E kontestanan ta sali for di nos reglanan i paginanan di parke. No tin kontesta? Un persona di nos tim ta kohe e via WhatsApp.</p></div>
     <div>
 <div class="ask__field">
   <label for="ask-q">Skirbi bo pregunta</label>
@@ -150,13 +153,23 @@
 </div></div>
   </div>
 </section>
+<script>
+document.querySelectorAll("[data-yt]").forEach((b) => b.addEventListener("click", () => {
+  const f = document.createElement("iframe");
+  f.src = "https://www.youtube-nocookie.com/embed/" + b.dataset.yt + "?autoplay=1";
+  f.title = b.getAttribute("aria-label"); f.allow = "autoplay; encrypted-media; picture-in-picture"; f.allowFullscreen = true;
+  b.replaceChildren(f);
+}, { once: true }));
+document.querySelectorAll("[data-coin]").forEach((b) => b.addEventListener("click", () => b.setAttribute("aria-pressed", String(b.getAttribute("aria-pressed") !== "true"))));
+</script>
 
 </main>
 
 <footer class="site-foot">
   <div class="container">
+    <div class="foot-squares"><img src="../img/sq-red.svg" alt="" width="40" height="40"><img src="../img/sq-green.svg" alt="" width="40" height="40"><img src="../img/sq-yellow.svg" alt="" width="40" height="40"><img src="../img/sq-blue.svg" alt="" width="40" height="40"></div>
     <p class="foot-statement">Bo nature fee ta tene rangernan riba awa i den parke.</p>
-    <a class="btn btn--light" href="../pap/nature-fee/">Paga bo nature fee</a>
+    <a class="btn btn--primary" href="../pap/nature-fee/">Paga bo nature fee</a>
     <div class="foot-cols">
       <div><h2 class="foot-h">Bishita</h2><ul><li><a href="../bonaire-national-marine-park/">Parke Nashonal Marino di Boneiru</a></li><li><a href="../pap/washington-slagbaai-national-park/">Parke Nashonal Washington Slagbaai</a></li><li><a href="../washington-slagbaai-national-park/camping/">Kampa na Slagbaai</a></li><li><a href="../bonaire-national-marine-park/dive-map/">Mapa di sitio di bus</a></li><li><a href="../rules-and-regulations/">Reglanan</a></li></ul></div><div><h2 class="foot-h">Siña</h2><ul><li><a href="../nature-projects/">Proyektonan di naturalesa</a></li><li><a href="../education/">Edukashon</a></li><li><a href="../education/junior-rangers/">Junior Rangers</a></li><li><a href="../nature-projects/research-monitoring/">Investigashon</a></li><li><a href="../legislation/">Pèrmit i lei</a></li></ul></div><div><h2 class="foot-h">STINAPA</h2><ul><li><a href="../organization/">Tokante STINAPA</a></li><li><a href="../organization/staff/">Nos hendenan</a></li><li><a href="../organization/stinapa-documents/">Dokumentonan</a></li><li><a href="../join-us/">Traha ku nos</a></li><li><a href="../news/">Notisia</a></li></ul></div>
       <div>

@@ -1,0 +1,36 @@
+/* Species cards: a photo, the names, one fact and a credit. Tokens only. */
+.species-block { margin-top: var(--space-2xl); }
+.species-block > h2 { margin: 0 0 var(--space-sm); }
+.species-block > .species-intro { margin: 0 0 var(--space-lg); color: var(--color-ink-2); max-width: 60ch; }
+
+.species-wrap { container-type: inline-size; container-name: species; }
+
+.species { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-xl) var(--space-md); }
+@container species (min-width: 640px) { .species { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-xl) var(--space-lg); } }
+@container species (min-width: 900px) { .species { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+@container species (max-width: 299px) { .species { grid-template-columns: minmax(0, 1fr); } }
+
+.species__card { display: grid; grid-template-rows: auto 1fr; gap: var(--space-sm); align-content: start; min-width: 0; }
+.species__photo { margin: 0; aspect-ratio: 4 / 3; overflow: hidden; border-radius: var(--radius-card); background: var(--color-paper-2); border: var(--rule-hair) solid var(--color-rule); }
+.species__photo img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.species__photo--none { display: grid; place-items: center; padding: var(--space-md); text-align: center; color: var(--color-muted); font-size: var(--text-sm); }
+
+.species__body { display: grid; gap: var(--space-3xs); align-content: start; min-width: 0; }
+.species__name { margin: 0; font-size: var(--text-lg); font-weight: 700; line-height: 1.2; overflow-wrap: anywhere; }
+.species__name a { color: inherit; text-decoration: none; }
+.species__name a:hover { color: var(--color-accent); text-decoration: underline; text-underline-offset: 3px; }
+.species__name a:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; border-radius: 2px; }
+.species__local { margin: 0; color: var(--color-ink-2); font-size: var(--text-sm); }
+.species__sci { margin: 0; font-style: italic; color: var(--color-muted); font-size: var(--text-sm); overflow-wrap: anywhere; }
+.species__fact { margin: var(--space-2xs) 0 0; font-size: var(--text-sm); color: var(--color-ink-2); }
+.species__credit { margin: var(--space-2xs) 0 0; font-size: var(--text-xs); color: var(--color-muted); overflow-wrap: anywhere; }
+.species__credit a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
+.species__credit a:hover { color: var(--color-accent); }
+.species__credit a:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; border-radius: 2px; }
+
+.photo-credits { margin-top: var(--space-2xl); padding-top: var(--space-md); border-top: var(--rule-hair) solid var(--color-rule); font-size: var(--text-xs); color: var(--color-muted); }
+.photo-credits h2 { margin: 0 0 var(--space-2xs); font-size: var(--text-sm); font-weight: 700; color: var(--color-ink-2); }
+.photo-credits p { margin: 0; line-height: 1.6; }
+.photo-credits a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
+.photo-credits a:hover { color: var(--color-accent); }
+.photo-credits a:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; border-radius: 2px; }

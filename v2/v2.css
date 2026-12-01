@@ -78,7 +78,7 @@ p { margin: 0; text-wrap: pretty; }
 .park { position: relative; min-height: 86vh; display: grid; align-content: end; color: var(--on-dark); text-decoration: none; isolation: isolate; overflow: clip; }
 .park > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: -2; transition: transform 900ms var(--ease); }
 .park:hover > img { transform: scale(1.03); }
-.park__band { padding: var(--s6) var(--gutter) var(--s6); display: grid; gap: var(--s3); }
+.park__band { padding: var(--s4) var(--gutter) var(--s6); display: grid; gap: var(--s3); }
 .park--marine .park__band { background: var(--st-blue); }
 .park--wsnp .park__band { background: var(--st-green); }
 .park__mark { width: 36px; height: 36px; display: block; }
@@ -205,3 +205,24 @@ p { margin: 0; text-wrap: pretty; }
 }
 .tag { justify-self: start; display: inline-flex; align-items: center; padding: var(--s1) var(--s3); border-radius: 999px; background: var(--paper); color: var(--st-green); font-size: 14px; font-weight: 700; }
 .tag--out { color: var(--ink-2); }
+
+/* ---- the logo's own curves, one per square ---- */
+.curve { display: block; width: 100%; }
+.curve--park { position: absolute; left: 0; right: 0; height: clamp(90px, 12vw, 180px); bottom: calc(100% - 1px); }
+.park { --band-h: 0px; }
+.park--marine .curve path { fill: var(--st-blue); }
+.park--wsnp .curve path { fill: var(--st-green); }
+.park--wsnp .curve--hill { height: clamp(110px, 14vw, 210px); }
+.park__band { position: relative; }
+.park__band { padding-top: 0; }
+.park--marine .curve--park, .park--wsnp .curve--park { bottom: calc(100% - 1px); }
+.park { display: flex; flex-direction: column; justify-content: flex-end; }
+.park__band { margin-top: 0; }
+
+.fee { position: relative; background: var(--st-yellow-light); overflow: clip; isolation: isolate; }
+.fee__step { position: absolute; inset: 0; width: 100%; height: 100%; z-index: -1; }
+.fee__step path { fill: var(--st-yellow); }
+
+.people__text { position: relative; isolation: isolate; overflow: clip; align-content: start; padding-top: var(--s8); }
+.people__sun { position: absolute; right: 0; bottom: 0; width: 78%; height: auto; z-index: -1; }
+.people__sun path { fill: var(--st-red); }

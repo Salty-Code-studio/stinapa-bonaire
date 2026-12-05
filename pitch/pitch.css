@@ -82,6 +82,8 @@ p { margin: 0; text-wrap: pretty; }
 .desk__note label h2 { font-size: 1.5rem; }
 textarea { width: 100%; font: inherit; font-size: 16px; line-height: 1.5; padding: var(--s3); border: 1px solid var(--ink); border-radius: var(--r); background: var(--paper); color: var(--ink); resize: vertical; }
 textarea:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+.desk__photo { margin: 0; width: min(100%, 280px); }
+.desk__photo img { display: block; width: 100%; height: auto; border-radius: var(--r); }
 .hint { color: var(--muted); font-size: 15px; }
 .desk__drafts { display: grid; gap: var(--s4); }
 .empty { color: var(--muted); padding: var(--s6); border: 1px dashed var(--rule); text-align: center; }
